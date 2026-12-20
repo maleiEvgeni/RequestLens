@@ -9,6 +9,9 @@ node_modules/
 /request-lens-tests/test-results/
 /request-lens-tests/playwright-report/
 
+# Outdated Chrome Web Store screenshot
+/request-lens-store-assets/settings-1280x800.png
+
 # Extension packages, signing keys and exported browsing history
 /request-lens*.zip
 /request-lens*.crx
