@@ -1,0 +1,335 @@
+{
+  "name": {
+    "message": "Request Lens — Requêtes en double"
+  },
+  "description": {
+    "message": "Détecte les doublons et les erreurs HTTP 4xx/5xx sur les sites choisis. Nettoie l’historique local à heure fixe."
+  },
+  "copyUrl": {
+    "message": "Copier l’URL complète"
+  },
+  "urlCopied": {
+    "message": "URL copiée"
+  },
+  "copyFailed": {
+    "message": "Impossible de copier l’URL"
+  },
+  "urlUnavailable": {
+    "message": "URL complète indisponible. Rechargez la page pour créer une nouvelle entrée."
+  },
+  "quickTime": {
+    "message": "Filtres de période rapides"
+  },
+  "allTime": {
+    "message": "Toute la période"
+  },
+  "today": {
+    "message": "Aujourd’hui"
+  },
+  "yesterday": {
+    "message": "Hier"
+  },
+  "futureTime": {
+    "message": "La date et l’heure ne peuvent pas être dans le futur."
+  },
+  "loadFrom": {
+    "message": "Chargements à partir du"
+  },
+  "loadTo": {
+    "message": "Jusqu’au"
+  },
+  "exportCsv": {
+    "message": "Exporter en CSV"
+  },
+  "csvNotice": {
+    "message": "Heure locale. Le CSV contient tous les résultats filtrés avec les codes de réponse et les URL complètes. Les paramètres peuvent contenir des données sensibles."
+  },
+  "invalidRange": {
+    "message": "Vérifiez les dates et les heures. La fin doit suivre le début ou coïncider avec lui."
+  },
+  "csvFailed": {
+    "message": "Impossible de créer le CSV"
+  },
+  "urlPrivacy": {
+    "message": "Les parties masquées des URL des pages, des requêtes en double et des requêtes en échec sont chiffrées et stockées localement jusqu’à la suppression de l’entrée. Les liens copiés peuvent contenir des données sensibles."
+  },
+  "httpErrors": {
+    "message": "Erreurs HTTP"
+  },
+  "allLoads": {
+    "message": "Tous les chargements"
+  },
+  "resetFilters": {
+    "message": "Réinitialiser les filtres"
+  },
+  "initiator": {
+    "message": "Initiateur"
+  },
+  "settings": {
+    "message": "Paramètres"
+  },
+  "history": {
+    "message": "Historique des chargements"
+  },
+  "clear": {
+    "message": "Effacer l’historique"
+  },
+  "search": {
+    "message": "Rechercher une page ou requête"
+  },
+  "only": {
+    "message": "Avec doublons uniquement"
+  },
+  "previous": {
+    "message": "Précédent"
+  },
+  "next": {
+    "message": "Suivant"
+  },
+  "remove": {
+    "message": "Supprimer l’entrée"
+  },
+  "total": {
+    "message": "Requêtes"
+  },
+  "unique": {
+    "message": "Uniques"
+  },
+  "repeats": {
+    "message": "Doublons"
+  },
+  "rate": {
+    "message": "Taux de doublons"
+  },
+  "groups": {
+    "message": "Requêtes répétées"
+  },
+  "catchup": {
+    "message": "Si Chrome est fermé, le nettoyage aura lieu au prochain démarrage."
+  },
+  "edit": {
+    "message": "Modifier"
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "language": {
+    "message": "Langue de l’interface"
+  },
+  "auto": {
+    "message": "Automatique"
+  },
+  "enabled": {
+    "message": "Analyser les nouveaux chargements"
+  },
+  "domains": {
+    "message": "Domaines du site et de l’API"
+  },
+  "domainsHelp": {
+    "message": "Séparez les domaines par des virgules ou des sauts de ligne. *.example.com inclut le domaine et ses sous-domaines. L’accès couvre HTTP et HTTPS sur tous les ports."
+  },
+  "kind": {
+    "message": "Inclure"
+  },
+  "all": {
+    "message": "Toutes les ressources"
+  },
+  "api": {
+    "message": "Fetch / XHR uniquement"
+  },
+  "window": {
+    "message": "Durée de l’analyse"
+  },
+  "daily": {
+    "message": "Nettoyage quotidien"
+  },
+  "retention": {
+    "message": "Supprimer"
+  },
+  "never": {
+    "message": "Ne rien supprimer"
+  },
+  "everything": {
+    "message": "Tout l’historique"
+  },
+  "older": {
+    "message": "Plus de {days}"
+  },
+  "time": {
+    "message": "Heure locale"
+  },
+  "privacy": {
+    "message": "Les nettoyages manqués ont lieu au démarrage de Chrome. L’historique reste sur cet appareil. Les chemins des URL sont visibles et les valeurs des paramètres sont masquées."
+  },
+  "cancel": {
+    "message": "Annuler"
+  },
+  "save": {
+    "message": "Enregistrer"
+  },
+  "pause": {
+    "message": "Suspendre sur tous les sites"
+  },
+  "noAccess": {
+    "message": "Accès refusé"
+  },
+  "noDomains": {
+    "message": "Aucun domaine"
+  },
+  "running": {
+    "message": "Analyse active"
+  },
+  "paused": {
+    "message": "En pause"
+  },
+  "reloadError": {
+    "message": "Impossible de recharger l’onglet initial. Ouvrez le site et réessayez."
+  },
+  "accessError": {
+    "message": "Chrome a refusé l’accès. Vérifiez les autorisations du site."
+  },
+  "invalidDomain": {
+    "message": "Saisissez un domaine comme shop.example.com ou *.example.com"
+  },
+  "invalidSettings": {
+    "message": "Vérifiez les paramètres."
+  },
+  "storageError": {
+    "message": "Impossible d’enregistrer l’historique."
+  },
+  "error": {
+    "message": "Erreur de l’extension"
+  },
+  "openPage": {
+    "message": "Ouvrez une page web"
+  },
+  "unsupported": {
+    "message": "Les pages internes de Chrome ne peuvent pas être analysées."
+  },
+  "addHelp": {
+    "message": "Ajoutez ce domaine et rechargez la page. Vous pouvez ajouter un domaine distinct pour l’API dans les paramètres."
+  },
+  "reloadHelp": {
+    "message": "Après le rechargement, les requêtes seront enregistrées pendant {duration}."
+  },
+  "configureDomains": {
+    "message": "Configurer les domaines"
+  },
+  "addReload": {
+    "message": "Ajouter le domaine et recharger"
+  },
+  "enableReload": {
+    "message": "Activer et recharger"
+  },
+  "reload": {
+    "message": "Recharger et analyser"
+  },
+  "analyzing": {
+    "message": "Analyse en cours…"
+  },
+  "loaded": {
+    "message": "Chargement"
+  },
+  "calls": {
+    "message": "Appels"
+  },
+  "signature": {
+    "message": "Empreinte"
+  },
+  "times": {
+    "message": "Temps depuis le début du chargement en ms"
+  },
+  "first": {
+    "message": "100 premiers"
+  },
+  "noDuplicates": {
+    "message": "Aucun doublon détecté"
+  },
+  "fromCache": {
+    "message": "En cache"
+  },
+  "byType": {
+    "message": "Par type"
+  },
+  "typeImages": {
+    "message": "Images"
+  },
+  "typeFonts": {
+    "message": "Polices"
+  },
+  "typeMedia": {
+    "message": "Médias"
+  },
+  "typeOther": {
+    "message": "Autres"
+  },
+  "callStack": {
+    "message": "Pile d’appels"
+  },
+  "stackUnavailable": {
+    "message": "Pile indisponible pour cet appel"
+  },
+  "cacheAdded": {
+    "message": "Ressources supplémentaires du cache — {count}"
+  },
+  "noRequests": {
+    "message": "Aucune requête visible sur cette période. Vérifiez les domaines et le mode de capture. Certaines ressources en cache peuvent être invisibles."
+  },
+  "skipped": {
+    "message": "Requêtes ignorées avec fichier ou corps indisponible"
+  },
+  "note": {
+    "message": "Les doublons ont la même méthode, la même URL complète et le même corps. Les valeurs des paramètres sont masquées. Les répétitions peuvent être volontaires."
+  },
+  "off": {
+    "message": "Nettoyage automatique désactivé"
+  },
+  "scheduled": {
+    "message": "Nettoyage quotidien à {time}"
+  },
+  "keep": {
+    "message": "Conserver pendant {days}"
+  },
+  "clearAll": {
+    "message": "Tout supprimer"
+  },
+  "notFound": {
+    "message": "Aucun résultat"
+  },
+  "grant": {
+    "message": "Autoriser l’accès"
+  },
+  "startDomain": {
+    "message": "Commencez par un domaine"
+  },
+  "waiting": {
+    "message": "En attente du premier chargement"
+  },
+  "filterHelp": {
+    "message": "Modifiez la recherche ou désactivez le filtre des doublons."
+  },
+  "setupHelp": {
+    "message": "Saisissez les domaines du site et de l’API dans les paramètres, puis rechargez la page."
+  },
+  "waitHelp": {
+    "message": "Rechargez une page d’un domaine sélectionné. Les résultats de chaque chargement apparaîtront ici."
+  },
+  "addDomain": {
+    "message": "Ajouter un domaine"
+  },
+  "configure": {
+    "message": "Configurer l’analyse"
+  },
+  "saveChanges": {
+    "message": "Enregistrer les modifications des paramètres ?"
+  },
+  "discardChanges": {
+    "message": "Ne pas enregistrer"
+  },
+  "confirmClear": {
+    "message": "Effacer l’historique de tous les domaines, y compris les entrées masquées par les filtres ?"
+  },
+  "confirmRemove": {
+    "message": "Supprimer ce chargement de l’historique ?"
+  }
+}

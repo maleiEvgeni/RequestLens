@@ -1,0 +1,335 @@
+{
+  "name": {
+    "message": "Request Lens — 重複リクエスト検出"
+  },
+  "description": {
+    "message": "指定したサイトで重複リクエストと HTTP 4xx/5xx エラーを検出します。履歴は端末に保存され、設定した時刻に削除されます。"
+  },
+  "copyUrl": {
+    "message": "完全な URL をコピー"
+  },
+  "urlCopied": {
+    "message": "URL をコピーしました"
+  },
+  "copyFailed": {
+    "message": "URL をコピーできませんでした"
+  },
+  "urlUnavailable": {
+    "message": "完全な URL を取得できません。ページを再読み込みして新しい記録を作成してください。"
+  },
+  "quickTime": {
+    "message": "期間のクイックフィルター"
+  },
+  "allTime": {
+    "message": "すべての期間"
+  },
+  "today": {
+    "message": "今日"
+  },
+  "yesterday": {
+    "message": "昨日"
+  },
+  "futureTime": {
+    "message": "未来の日時は選択できません。"
+  },
+  "loadFrom": {
+    "message": "読み込み開始日時（開始）"
+  },
+  "loadTo": {
+    "message": "終了日時"
+  },
+  "exportCsv": {
+    "message": "CSV をエクスポート"
+  },
+  "csvNotice": {
+    "message": "現地時間。CSV にはフィルターに一致するすべての結果と応答コード、完全な URL が含まれます。パラメータに機密情報が含まれる場合があります。"
+  },
+  "invalidRange": {
+    "message": "日時を確認してください。終了日時は開始日時以降にしてください。"
+  },
+  "csvFailed": {
+    "message": "CSV を作成できませんでした"
+  },
+  "urlPrivacy": {
+    "message": "ページ、重複したリクエスト、失敗したリクエストの URL の非表示部分は、記録が削除されるまで端末に暗号化して保存されます。コピーしたリンクには機密情報が含まれる場合があります。"
+  },
+  "httpErrors": {
+    "message": "HTTP エラー"
+  },
+  "allLoads": {
+    "message": "すべての読み込み"
+  },
+  "resetFilters": {
+    "message": "フィルタをリセット"
+  },
+  "initiator": {
+    "message": "リクエスト元"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "history": {
+    "message": "ページ読み込み履歴"
+  },
+  "clear": {
+    "message": "履歴を消去"
+  },
+  "search": {
+    "message": "ページやリクエストを検索"
+  },
+  "only": {
+    "message": "重複がある場合のみ"
+  },
+  "previous": {
+    "message": "前へ"
+  },
+  "next": {
+    "message": "次へ"
+  },
+  "remove": {
+    "message": "履歴から削除"
+  },
+  "total": {
+    "message": "リクエスト数"
+  },
+  "unique": {
+    "message": "一意の件数"
+  },
+  "repeats": {
+    "message": "重複数"
+  },
+  "rate": {
+    "message": "重複率"
+  },
+  "groups": {
+    "message": "重複リクエスト"
+  },
+  "catchup": {
+    "message": "Chrome が閉じている場合は、次回の起動時に削除します。"
+  },
+  "edit": {
+    "message": "変更"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "language": {
+    "message": "表示言語"
+  },
+  "auto": {
+    "message": "自動"
+  },
+  "enabled": {
+    "message": "新しいページの読み込みを分析"
+  },
+  "domains": {
+    "message": "サイトと API のドメイン"
+  },
+  "domainsHelp": {
+    "message": "ドメインは改行または半角カンマで区切ります。*.example.com にはそのドメインとすべてのサブドメインが含まれます。すべてのポートの HTTP と HTTPS が対象です。"
+  },
+  "kind": {
+    "message": "対象"
+  },
+  "all": {
+    "message": "すべてのリソース"
+  },
+  "api": {
+    "message": "Fetch / XHR のみ"
+  },
+  "window": {
+    "message": "分析時間"
+  },
+  "daily": {
+    "message": "毎日の履歴削除"
+  },
+  "retention": {
+    "message": "削除対象"
+  },
+  "never": {
+    "message": "削除しない"
+  },
+  "everything": {
+    "message": "すべての履歴"
+  },
+  "older": {
+    "message": "{days}より前の履歴"
+  },
+  "time": {
+    "message": "現地時刻"
+  },
+  "privacy": {
+    "message": "実行できなかった削除処理は Chrome の起動時に行います。履歴はこの端末に保存されます。URL のパスは表示され、パラメータの値は非表示になります。"
+  },
+  "cancel": {
+    "message": "キャンセル"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "pause": {
+    "message": "すべてのサイトで一時停止"
+  },
+  "noAccess": {
+    "message": "アクセス不可"
+  },
+  "noDomains": {
+    "message": "ドメイン未設定"
+  },
+  "running": {
+    "message": "分析オン"
+  },
+  "paused": {
+    "message": "一時停止中"
+  },
+  "reloadError": {
+    "message": "元のタブを再読み込みできませんでした。サイトを開いてもう一度お試しください。"
+  },
+  "accessError": {
+    "message": "Chrome でアクセスが許可されていません。サイトの権限を確認してください。"
+  },
+  "invalidDomain": {
+    "message": "shop.example.com または *.example.com のようにドメインを入力してください。"
+  },
+  "invalidSettings": {
+    "message": "設定を確認してください。"
+  },
+  "storageError": {
+    "message": "履歴を保存できませんでした。"
+  },
+  "error": {
+    "message": "拡張機能のエラー"
+  },
+  "openPage": {
+    "message": "ウェブページを開いてください"
+  },
+  "unsupported": {
+    "message": "Chrome の内部ページは分析できません。"
+  },
+  "addHelp": {
+    "message": "このドメインを追加してページを再読み込みしてください。別の API ドメインは設定で追加できます。"
+  },
+  "reloadHelp": {
+    "message": "再読み込み後、{duration}間のリクエストを記録します。"
+  },
+  "configureDomains": {
+    "message": "ドメインを設定"
+  },
+  "addReload": {
+    "message": "ドメインを追加して再読み込み"
+  },
+  "enableReload": {
+    "message": "有効にして再読み込み"
+  },
+  "reload": {
+    "message": "再読み込みして分析"
+  },
+  "analyzing": {
+    "message": "分析中…"
+  },
+  "loaded": {
+    "message": "読み込み"
+  },
+  "calls": {
+    "message": "呼び出し回数"
+  },
+  "signature": {
+    "message": "フィンガープリント"
+  },
+  "times": {
+    "message": "読み込み開始からの経過時間（ミリ秒）"
+  },
+  "first": {
+    "message": "最初の 100 件"
+  },
+  "noDuplicates": {
+    "message": "重複は見つかりませんでした"
+  },
+  "fromCache": {
+    "message": "キャッシュから"
+  },
+  "byType": {
+    "message": "種類別"
+  },
+  "typeImages": {
+    "message": "画像"
+  },
+  "typeFonts": {
+    "message": "フォント"
+  },
+  "typeMedia": {
+    "message": "メディア"
+  },
+  "typeOther": {
+    "message": "その他"
+  },
+  "callStack": {
+    "message": "コールスタック"
+  },
+  "stackUnavailable": {
+    "message": "この呼び出しのスタックは利用できません"
+  },
+  "cacheAdded": {
+    "message": "キャッシュから追加で検出した件数 — {count}"
+  },
+  "noRequests": {
+    "message": "この期間に確認できるリクエストはありません。ドメインと記録モードをご確認ください。キャッシュからの読み込みは一部検出できない場合があります。"
+  },
+  "skipped": {
+    "message": "ファイルを含むか本文を取得できず、除外したリクエスト数"
+  },
+  "note": {
+    "message": "メソッド、完全な URL、本文が同じリクエストを重複と判定します。パラメータの値は非表示です。意図した反復処理も含まれます。"
+  },
+  "off": {
+    "message": "自動削除はオフです"
+  },
+  "scheduled": {
+    "message": "毎日 {time} に削除"
+  },
+  "keep": {
+    "message": "{days}保存"
+  },
+  "clearAll": {
+    "message": "すべて削除"
+  },
+  "notFound": {
+    "message": "該当する結果はありません"
+  },
+  "grant": {
+    "message": "アクセスを許可"
+  },
+  "startDomain": {
+    "message": "ドメインを追加してください"
+  },
+  "waiting": {
+    "message": "最初の読み込みを待っています"
+  },
+  "filterHelp": {
+    "message": "検索条件を変更するか、重複フィルタを解除してください。"
+  },
+  "setupHelp": {
+    "message": "設定でサイトと API のドメインを指定してから、ページを再読み込みしてください。"
+  },
+  "waitHelp": {
+    "message": "選択したドメインのページを再読み込みしてください。読み込みごとの結果がここに表示されます。"
+  },
+  "addDomain": {
+    "message": "ドメインを追加"
+  },
+  "configure": {
+    "message": "分析を設定"
+  },
+  "saveChanges": {
+    "message": "設定の変更を保存しますか？"
+  },
+  "discardChanges": {
+    "message": "保存しない"
+  },
+  "confirmClear": {
+    "message": "フィルタで非表示の項目も含め、すべてのドメインの履歴を削除しますか？"
+  },
+  "confirmRemove": {
+    "message": "この読み込みを履歴から削除しますか？"
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "name": {
+    "message": "Request Lens — Doppelte Anfragen"
+  },
+  "description": {
+    "message": "Findet doppelte Anfragen und HTTP-Fehler (4xx/5xx) auf ausgewählten Websites. Löscht den lokalen Verlauf nach Zeitplan."
+  },
+  "copyUrl": {
+    "message": "Vollständige URL kopieren"
+  },
+  "urlCopied": {
+    "message": "URL kopiert"
+  },
+  "copyFailed": {
+    "message": "URL konnte nicht kopiert werden"
+  },
+  "urlUnavailable": {
+    "message": "Vollständige URL nicht verfügbar. Laden Sie die Seite neu, um einen neuen Eintrag zu erstellen."
+  },
+  "quickTime": {
+    "message": "Schnellauswahl für den Zeitraum"
+  },
+  "allTime": {
+    "message": "Gesamter Zeitraum"
+  },
+  "today": {
+    "message": "Heute"
+  },
+  "yesterday": {
+    "message": "Gestern"
+  },
+  "futureTime": {
+    "message": "Datum und Uhrzeit dürfen nicht in der Zukunft liegen."
+  },
+  "loadFrom": {
+    "message": "Ladevorgänge ab"
+  },
+  "loadTo": {
+    "message": "Bis einschließlich"
+  },
+  "exportCsv": {
+    "message": "CSV exportieren"
+  },
+  "csvNotice": {
+    "message": "Ortszeit. Die CSV-Datei enthält alle gefilterten Ergebnisse mit Statuscodes und vollständigen URLs. Parameter können vertrauliche Daten enthalten."
+  },
+  "invalidRange": {
+    "message": "Datum und Uhrzeit prüfen. Das Ende darf nicht vor dem Beginn liegen."
+  },
+  "csvFailed": {
+    "message": "CSV konnte nicht erstellt werden"
+  },
+  "urlPrivacy": {
+    "message": "Ausgeblendete Teile der URLs von Seiten, doppelten und fehlgeschlagenen Anfragen werden bis zum Löschen des Eintrags lokal verschlüsselt gespeichert. Kopierte Links können vertrauliche Daten enthalten."
+  },
+  "httpErrors": {
+    "message": "HTTP-Fehler"
+  },
+  "allLoads": {
+    "message": "Alle Seitenaufrufe"
+  },
+  "resetFilters": {
+    "message": "Filter zurücksetzen"
+  },
+  "initiator": {
+    "message": "Initiator"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "history": {
+    "message": "Seitenaufrufe"
+  },
+  "clear": {
+    "message": "Verlauf löschen"
+  },
+  "search": {
+    "message": "Seite oder Anfrage suchen"
+  },
+  "only": {
+    "message": "Nur mit Duplikaten"
+  },
+  "previous": {
+    "message": "Zurück"
+  },
+  "next": {
+    "message": "Weiter"
+  },
+  "remove": {
+    "message": "Eintrag löschen"
+  },
+  "total": {
+    "message": "Anfragen"
+  },
+  "unique": {
+    "message": "Eindeutig"
+  },
+  "repeats": {
+    "message": "Duplikate"
+  },
+  "rate": {
+    "message": "Duplikatanteil"
+  },
+  "groups": {
+    "message": "Wiederholte Anfragen"
+  },
+  "catchup": {
+    "message": "Ist Chrome geschlossen, wird die Bereinigung beim nächsten Start nachgeholt."
+  },
+  "edit": {
+    "message": "Ändern"
+  },
+  "close": {
+    "message": "Schließen"
+  },
+  "language": {
+    "message": "Sprache"
+  },
+  "auto": {
+    "message": "Automatisch"
+  },
+  "enabled": {
+    "message": "Neue Seitenaufrufe analysieren"
+  },
+  "domains": {
+    "message": "Website- und API-Domains"
+  },
+  "domainsHelp": {
+    "message": "Domains durch Kommas oder Zeilenumbrüche trennen. *.example.com umfasst die Domain und alle Subdomains. Der Zugriff gilt für HTTP und HTTPS auf allen Ports."
+  },
+  "kind": {
+    "message": "Erfassen"
+  },
+  "all": {
+    "message": "Alle Ressourcen"
+  },
+  "api": {
+    "message": "Nur Fetch / XHR"
+  },
+  "window": {
+    "message": "Erfassungsdauer"
+  },
+  "daily": {
+    "message": "Tägliche Bereinigung"
+  },
+  "retention": {
+    "message": "Löschen"
+  },
+  "never": {
+    "message": "Nichts löschen"
+  },
+  "everything": {
+    "message": "Gesamter Verlauf"
+  },
+  "older": {
+    "message": "Älter als {days}"
+  },
+  "time": {
+    "message": "Ortszeit"
+  },
+  "privacy": {
+    "message": "Verpasste Bereinigungen werden beim Start von Chrome nachgeholt. Der Verlauf bleibt auf diesem Gerät. URL-Pfade sind sichtbar, Parameterwerte ausgeblendet."
+  },
+  "cancel": {
+    "message": "Abbrechen"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "pause": {
+    "message": "Auf allen Websites pausieren"
+  },
+  "noAccess": {
+    "message": "Kein Zugriff"
+  },
+  "noDomains": {
+    "message": "Keine Domains"
+  },
+  "running": {
+    "message": "Analyse aktiv"
+  },
+  "paused": {
+    "message": "Pausiert"
+  },
+  "reloadError": {
+    "message": "Der ursprüngliche Tab konnte nicht neu geladen werden. Öffnen Sie die Website und versuchen Sie es erneut."
+  },
+  "accessError": {
+    "message": "Chrome hat den Zugriff verweigert. Prüfen Sie die Websiteberechtigungen."
+  },
+  "invalidDomain": {
+    "message": "Geben Sie eine Domain ein, z. B. shop.example.com oder *.example.com"
+  },
+  "invalidSettings": {
+    "message": "Prüfen Sie die Einstellungen."
+  },
+  "storageError": {
+    "message": "Der Verlauf konnte nicht gespeichert werden."
+  },
+  "error": {
+    "message": "Erweiterungsfehler"
+  },
+  "openPage": {
+    "message": "Website öffnen"
+  },
+  "unsupported": {
+    "message": "Interne Chrome-Seiten können nicht analysiert werden."
+  },
+  "addHelp": {
+    "message": "Fügen Sie die Domain hinzu und laden Sie die Seite neu. Eine separate API-Domain können Sie in den Einstellungen hinzufügen."
+  },
+  "reloadHelp": {
+    "message": "Nach dem Neuladen werden Anfragen für {duration} erfasst."
+  },
+  "configureDomains": {
+    "message": "Domains einrichten"
+  },
+  "addReload": {
+    "message": "Domain hinzufügen und neu laden"
+  },
+  "enableReload": {
+    "message": "Aktivieren und neu laden"
+  },
+  "reload": {
+    "message": "Neu laden und prüfen"
+  },
+  "analyzing": {
+    "message": "Analyse läuft…"
+  },
+  "loaded": {
+    "message": "Seitenaufruf"
+  },
+  "calls": {
+    "message": "Aufrufe"
+  },
+  "signature": {
+    "message": "Fingerabdruck"
+  },
+  "times": {
+    "message": "Zeit seit Ladebeginn in ms"
+  },
+  "first": {
+    "message": "Erste 100"
+  },
+  "noDuplicates": {
+    "message": "Keine Duplikate gefunden"
+  },
+  "fromCache": {
+    "message": "Aus dem Cache"
+  },
+  "byType": {
+    "message": "Nach Typ"
+  },
+  "typeImages": {
+    "message": "Bilder"
+  },
+  "typeFonts": {
+    "message": "Schriften"
+  },
+  "typeMedia": {
+    "message": "Medien"
+  },
+  "typeOther": {
+    "message": "Sonstige"
+  },
+  "callStack": {
+    "message": "Aufrufliste"
+  },
+  "stackUnavailable": {
+    "message": "Für diesen Aufruf ist keine Aufrufliste verfügbar"
+  },
+  "cacheAdded": {
+    "message": "Zusätzlich aus dem Cache — {count}"
+  },
+  "noRequests": {
+    "message": "Keine Anfragen im Zeitraum sichtbar. Prüfen Sie die Domains und den Modus. Manche Zugriffe auf den Cache sind nicht sichtbar."
+  },
+  "skipped": {
+    "message": "Übersprungene Anfragen mit Datei oder nicht verfügbarem Inhalt"
+  },
+  "note": {
+    "message": "Duplikate haben dieselbe Methode, vollständige URL und denselben Anfrageinhalt. Parameterwerte sind ausgeblendet. Wiederholungen können beabsichtigt sein."
+  },
+  "off": {
+    "message": "Automatische Bereinigung aus"
+  },
+  "scheduled": {
+    "message": "Tägliche Bereinigung um {time}"
+  },
+  "keep": {
+    "message": "Aufbewahrung für {days}"
+  },
+  "clearAll": {
+    "message": "Alles löschen"
+  },
+  "notFound": {
+    "message": "Keine Treffer"
+  },
+  "grant": {
+    "message": "Zugriff erlauben"
+  },
+  "startDomain": {
+    "message": "Mit einer Domain beginnen"
+  },
+  "waiting": {
+    "message": "Warten auf den ersten Seitenaufruf"
+  },
+  "filterHelp": {
+    "message": "Ändern Sie die Suche oder deaktivieren Sie den Duplikatfilter."
+  },
+  "setupHelp": {
+    "message": "Geben Sie in den Einstellungen die Website- und API-Domains ein und laden Sie die Website neu."
+  },
+  "waitHelp": {
+    "message": "Laden Sie eine Seite einer ausgewählten Domain neu. Die Ergebnisse jedes Aufrufs erscheinen hier."
+  },
+  "addDomain": {
+    "message": "Domain hinzufügen"
+  },
+  "configure": {
+    "message": "Analyse einrichten"
+  },
+  "saveChanges": {
+    "message": "Änderungen an den Einstellungen speichern?"
+  },
+  "discardChanges": {
+    "message": "Nicht speichern"
+  },
+  "confirmClear": {
+    "message": "Verlauf aller Domains einschließlich ausgefilterter Einträge löschen?"
+  },
+  "confirmRemove": {
+    "message": "Diesen Seitenaufruf aus dem Verlauf löschen?"
+  }
+}

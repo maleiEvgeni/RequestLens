@@ -1,0 +1,335 @@
+{
+  "name": {
+    "message": "Request Lens — 重复请求检测"
+  },
+  "description": {
+    "message": "检测指定网站上的重复请求和 HTTP 4xx/5xx 错误。历史记录保存在本机，可定时清理。"
+  },
+  "copyUrl": {
+    "message": "复制完整网址"
+  },
+  "urlCopied": {
+    "message": "网址已复制"
+  },
+  "copyFailed": {
+    "message": "无法复制网址"
+  },
+  "urlUnavailable": {
+    "message": "无法获取完整网址。请重新加载网页以创建新记录。"
+  },
+  "quickTime": {
+    "message": "快捷时间筛选"
+  },
+  "allTime": {
+    "message": "全部时间"
+  },
+  "today": {
+    "message": "今天"
+  },
+  "yesterday": {
+    "message": "昨天"
+  },
+  "futureTime": {
+    "message": "不能选择未来的日期或时间。"
+  },
+  "loadFrom": {
+    "message": "加载起始时间"
+  },
+  "loadTo": {
+    "message": "截至"
+  },
+  "exportCsv": {
+    "message": "导出 CSV"
+  },
+  "csvNotice": {
+    "message": "使用本地时间。CSV 包含所有筛选结果、响应状态码和完整网址。参数可能包含敏感信息。"
+  },
+  "invalidRange": {
+    "message": "请检查日期和时间。结束时间不能早于开始时间。"
+  },
+  "csvFailed": {
+    "message": "无法创建 CSV"
+  },
+  "urlPrivacy": {
+    "message": "页面、重复请求和失败请求的网址中隐藏的部分会加密保存在本地，直到记录被删除。复制的链接可能包含敏感信息。"
+  },
+  "httpErrors": {
+    "message": "HTTP 错误"
+  },
+  "allLoads": {
+    "message": "全部加载记录"
+  },
+  "resetFilters": {
+    "message": "重置筛选条件"
+  },
+  "initiator": {
+    "message": "发起方"
+  },
+  "settings": {
+    "message": "设置"
+  },
+  "history": {
+    "message": "页面加载历史"
+  },
+  "clear": {
+    "message": "清空历史记录"
+  },
+  "search": {
+    "message": "搜索页面或请求"
+  },
+  "only": {
+    "message": "仅显示含重复请求的页面"
+  },
+  "previous": {
+    "message": "上一页"
+  },
+  "next": {
+    "message": "下一页"
+  },
+  "remove": {
+    "message": "删除记录"
+  },
+  "total": {
+    "message": "请求总数"
+  },
+  "unique": {
+    "message": "去重后"
+  },
+  "repeats": {
+    "message": "重复请求"
+  },
+  "rate": {
+    "message": "重复率"
+  },
+  "groups": {
+    "message": "重复请求详情"
+  },
+  "catchup": {
+    "message": "如果 Chrome 已关闭，将在下次启动时清理。"
+  },
+  "edit": {
+    "message": "修改"
+  },
+  "close": {
+    "message": "关闭"
+  },
+  "language": {
+    "message": "界面语言"
+  },
+  "auto": {
+    "message": "自动"
+  },
+  "enabled": {
+    "message": "分析新加载的页面"
+  },
+  "domains": {
+    "message": "网站和 API 域名"
+  },
+  "domainsHelp": {
+    "message": "每行输入一个域名，或用英文逗号分隔。*.example.com 包含该域名及其所有子域名。访问权限适用于所有端口的 HTTP 和 HTTPS。"
+  },
+  "kind": {
+    "message": "分析范围"
+  },
+  "all": {
+    "message": "所有资源"
+  },
+  "api": {
+    "message": "仅 Fetch / XHR"
+  },
+  "window": {
+    "message": "分析时长"
+  },
+  "daily": {
+    "message": "每日清理"
+  },
+  "retention": {
+    "message": "删除范围"
+  },
+  "never": {
+    "message": "不删除"
+  },
+  "everything": {
+    "message": "全部历史记录"
+  },
+  "older": {
+    "message": "超过 {days} 的记录"
+  },
+  "time": {
+    "message": "本地时间"
+  },
+  "privacy": {
+    "message": "错过的清理任务将在启动 Chrome 时执行。历史记录仅保存在此设备上。URL 路径可见，查询参数值已隐藏。"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "save": {
+    "message": "保存"
+  },
+  "pause": {
+    "message": "暂停分析所有网站"
+  },
+  "noAccess": {
+    "message": "无访问权限"
+  },
+  "noDomains": {
+    "message": "未设置域名"
+  },
+  "running": {
+    "message": "分析已开启"
+  },
+  "paused": {
+    "message": "已暂停"
+  },
+  "reloadError": {
+    "message": "无法重新加载原标签页。请打开网站并重试。"
+  },
+  "accessError": {
+    "message": "Chrome 未授予访问权限。请检查网站权限。"
+  },
+  "invalidDomain": {
+    "message": "请输入域名，例如 shop.example.com 或 *.example.com"
+  },
+  "invalidSettings": {
+    "message": "请检查设置。"
+  },
+  "storageError": {
+    "message": "无法保存历史记录。"
+  },
+  "error": {
+    "message": "扩展程序错误"
+  },
+  "openPage": {
+    "message": "请打开网页"
+  },
+  "unsupported": {
+    "message": "无法分析 Chrome 内部页面。"
+  },
+  "addHelp": {
+    "message": "添加此域名并重新加载页面。可在设置中单独添加 API 域名。"
+  },
+  "reloadHelp": {
+    "message": "重新加载后，将记录前 {duration} 内的请求。"
+  },
+  "configureDomains": {
+    "message": "设置域名"
+  },
+  "addReload": {
+    "message": "添加域名并重新加载"
+  },
+  "enableReload": {
+    "message": "开启并重新加载"
+  },
+  "reload": {
+    "message": "重新加载并分析"
+  },
+  "analyzing": {
+    "message": "正在分析…"
+  },
+  "loaded": {
+    "message": "页面加载"
+  },
+  "calls": {
+    "message": "调用次数"
+  },
+  "signature": {
+    "message": "指纹"
+  },
+  "times": {
+    "message": "距加载开始的时间（毫秒）"
+  },
+  "first": {
+    "message": "前 100 次"
+  },
+  "noDuplicates": {
+    "message": "未发现重复请求"
+  },
+  "fromCache": {
+    "message": "来自缓存"
+  },
+  "byType": {
+    "message": "按类型"
+  },
+  "typeImages": {
+    "message": "图片"
+  },
+  "typeFonts": {
+    "message": "字体"
+  },
+  "typeMedia": {
+    "message": "媒体"
+  },
+  "typeOther": {
+    "message": "其他"
+  },
+  "callStack": {
+    "message": "调用堆栈"
+  },
+  "stackUnavailable": {
+    "message": "此调用的堆栈不可用"
+  },
+  "cacheAdded": {
+    "message": "从缓存额外检测到 {count} 项"
+  },
+  "noRequests": {
+    "message": "此时间段内没有可见请求。请检查域名和捕获模式。部分缓存加载可能无法检测到。"
+  },
+  "skipped": {
+    "message": "已跳过包含文件或无法读取请求体的请求数"
+  },
+  "note": {
+    "message": "请求方法、完整 URL 和请求体均相同的请求视为重复请求。查询参数值已隐藏。部分重复调用可能符合预期。"
+  },
+  "off": {
+    "message": "自动清理已关闭"
+  },
+  "scheduled": {
+    "message": "每天 {time} 清理"
+  },
+  "keep": {
+    "message": "保留 {days}"
+  },
+  "clearAll": {
+    "message": "全部删除"
+  },
+  "notFound": {
+    "message": "未找到结果"
+  },
+  "grant": {
+    "message": "允许访问"
+  },
+  "startDomain": {
+    "message": "请先添加域名"
+  },
+  "waiting": {
+    "message": "等待首次页面加载"
+  },
+  "filterHelp": {
+    "message": "请更改搜索内容或关闭重复请求筛选。"
+  },
+  "setupHelp": {
+    "message": "请在设置中输入网站和 API 域名，然后重新加载页面。"
+  },
+  "waitHelp": {
+    "message": "请重新加载所选域名下的页面。每次加载的结果都会显示在这里。"
+  },
+  "addDomain": {
+    "message": "添加域名"
+  },
+  "configure": {
+    "message": "设置分析"
+  },
+  "saveChanges": {
+    "message": "要保存对设置的更改吗？"
+  },
+  "discardChanges": {
+    "message": "不保存"
+  },
+  "confirmClear": {
+    "message": "要删除所有域名的历史记录吗？筛选隐藏的记录也将被删除。"
+  },
+  "confirmRemove": {
+    "message": "要从历史记录中删除此次加载吗？"
+  }
+}

@@ -1,0 +1,335 @@
+{
+  "name": {
+    "message": "Request Lens — Duplicate Requests"
+  },
+  "description": {
+    "message": "Find duplicate requests and HTTP 4xx/5xx errors on selected sites. Compare call stacks and export filtered results to CSV."
+  },
+  "copyUrl": {
+    "message": "Copy full URL"
+  },
+  "urlCopied": {
+    "message": "URL copied"
+  },
+  "copyFailed": {
+    "message": "Could not copy URL"
+  },
+  "urlUnavailable": {
+    "message": "Full URL unavailable. Reload the website to create a new entry."
+  },
+  "quickTime": {
+    "message": "Quick time filters"
+  },
+  "allTime": {
+    "message": "All time"
+  },
+  "today": {
+    "message": "Today"
+  },
+  "yesterday": {
+    "message": "Yesterday"
+  },
+  "futureTime": {
+    "message": "Choose the current date and time or an earlier one."
+  },
+  "loadFrom": {
+    "message": "Loads from"
+  },
+  "loadTo": {
+    "message": "Through"
+  },
+  "exportCsv": {
+    "message": "Export CSV"
+  },
+  "csvNotice": {
+    "message": "Local time. CSV includes all filtered results with response codes and full URLs. Parameters may contain sensitive data."
+  },
+  "invalidRange": {
+    "message": "Check the dates and times. The end cannot be earlier than the start."
+  },
+  "csvFailed": {
+    "message": "Could not create CSV"
+  },
+  "urlPrivacy": {
+    "message": "Hidden parts of page, duplicate request and failed request URLs are encrypted and stored locally until the entry is deleted. Copied links may contain sensitive data."
+  },
+  "httpErrors": {
+    "message": "HTTP errors"
+  },
+  "allLoads": {
+    "message": "All page loads"
+  },
+  "resetFilters": {
+    "message": "Reset filters"
+  },
+  "initiator": {
+    "message": "Initiator"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "history": {
+    "message": "Page load history"
+  },
+  "clear": {
+    "message": "Clear history"
+  },
+  "search": {
+    "message": "Find a page or request"
+  },
+  "only": {
+    "message": "Only loads with duplicates"
+  },
+  "previous": {
+    "message": "Previous"
+  },
+  "next": {
+    "message": "Next"
+  },
+  "remove": {
+    "message": "Delete entry"
+  },
+  "total": {
+    "message": "Requests"
+  },
+  "unique": {
+    "message": "Unique"
+  },
+  "repeats": {
+    "message": "Duplicates"
+  },
+  "rate": {
+    "message": "Duplicate rate"
+  },
+  "groups": {
+    "message": "Repeated requests"
+  },
+  "catchup": {
+    "message": "If Chrome is closed, cleanup runs on the next launch."
+  },
+  "edit": {
+    "message": "Edit"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "language": {
+    "message": "Interface language"
+  },
+  "auto": {
+    "message": "Automatic"
+  },
+  "enabled": {
+    "message": "Analyze new page loads"
+  },
+  "domains": {
+    "message": "Site and API domains"
+  },
+  "domainsHelp": {
+    "message": "Separate domains with commas or line breaks. *.example.com includes the domain and its subdomains. Access covers HTTP and HTTPS on all ports."
+  },
+  "kind": {
+    "message": "Include"
+  },
+  "all": {
+    "message": "All resources"
+  },
+  "api": {
+    "message": "Fetch / XHR only"
+  },
+  "window": {
+    "message": "Capture duration"
+  },
+  "daily": {
+    "message": "Daily cleanup"
+  },
+  "retention": {
+    "message": "Delete"
+  },
+  "never": {
+    "message": "Never"
+  },
+  "everything": {
+    "message": "All history"
+  },
+  "older": {
+    "message": "Older than {days}"
+  },
+  "time": {
+    "message": "Local time"
+  },
+  "privacy": {
+    "message": "Missed cleanups run when Chrome starts. History stays on this device. URL paths are visible. Query values are hidden."
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "pause": {
+    "message": "Pause on all sites"
+  },
+  "noAccess": {
+    "message": "No access"
+  },
+  "noDomains": {
+    "message": "No domains"
+  },
+  "running": {
+    "message": "Analysis on"
+  },
+  "paused": {
+    "message": "Paused"
+  },
+  "reloadError": {
+    "message": "Could not reload the original tab. Open the site and try again."
+  },
+  "accessError": {
+    "message": "Chrome did not grant access. Check site permissions."
+  },
+  "invalidDomain": {
+    "message": "Enter a domain such as shop.example.com or *.example.com"
+  },
+  "invalidSettings": {
+    "message": "Check your settings."
+  },
+  "storageError": {
+    "message": "Could not save history."
+  },
+  "error": {
+    "message": "Extension error"
+  },
+  "openPage": {
+    "message": "Open a website"
+  },
+  "unsupported": {
+    "message": "Internal Chrome pages cannot be analyzed."
+  },
+  "addHelp": {
+    "message": "Add this domain and reload. You can add a separate API domain in settings."
+  },
+  "reloadHelp": {
+    "message": "After reload, requests will be tracked for {duration}."
+  },
+  "configureDomains": {
+    "message": "Set up domains"
+  },
+  "addReload": {
+    "message": "Add domain and reload"
+  },
+  "enableReload": {
+    "message": "Enable and reload"
+  },
+  "reload": {
+    "message": "Reload and analyze"
+  },
+  "analyzing": {
+    "message": "Analyzing…"
+  },
+  "loaded": {
+    "message": "Page load"
+  },
+  "calls": {
+    "message": "Calls"
+  },
+  "signature": {
+    "message": "Fingerprint"
+  },
+  "times": {
+    "message": "Time since page load started, ms"
+  },
+  "first": {
+    "message": "First 100"
+  },
+  "noDuplicates": {
+    "message": "No duplicates found"
+  },
+  "fromCache": {
+    "message": "From cache"
+  },
+  "byType": {
+    "message": "By type"
+  },
+  "typeImages": {
+    "message": "Images"
+  },
+  "typeFonts": {
+    "message": "Fonts"
+  },
+  "typeMedia": {
+    "message": "Media"
+  },
+  "typeOther": {
+    "message": "Other"
+  },
+  "callStack": {
+    "message": "Call stack"
+  },
+  "stackUnavailable": {
+    "message": "No stack available for this call"
+  },
+  "cacheAdded": {
+    "message": "Additional cache hits — {count}"
+  },
+  "noRequests": {
+    "message": "No requests visible in this interval. Check the domains and capture mode. Some cached loads may be unavailable."
+  },
+  "skipped": {
+    "message": "Skipped requests with files or unavailable bodies"
+  },
+  "note": {
+    "message": "Duplicates share a method, full URL and request body. Query values are hidden. Repeated calls may be intentional."
+  },
+  "off": {
+    "message": "Automatic cleanup is off"
+  },
+  "scheduled": {
+    "message": "Daily cleanup at {time}"
+  },
+  "keep": {
+    "message": "Keep for {days}"
+  },
+  "clearAll": {
+    "message": "Delete all"
+  },
+  "notFound": {
+    "message": "No matching results"
+  },
+  "grant": {
+    "message": "Allow access"
+  },
+  "startDomain": {
+    "message": "Start with a domain"
+  },
+  "waiting": {
+    "message": "Waiting for the first page load"
+  },
+  "filterHelp": {
+    "message": "Try another search or turn off the duplicate filter."
+  },
+  "setupHelp": {
+    "message": "Enter the site and API domains in settings, then reload the site."
+  },
+  "waitHelp": {
+    "message": "Reload a page on a selected domain. Results for each load will appear here."
+  },
+  "addDomain": {
+    "message": "Add domain"
+  },
+  "configure": {
+    "message": "Configure analysis"
+  },
+  "saveChanges": {
+    "message": "Save changes to settings?"
+  },
+  "discardChanges": {
+    "message": "Don’t save"
+  },
+  "confirmClear": {
+    "message": "Delete history for all domains, including entries hidden by filters?"
+  },
+  "confirmRemove": {
+    "message": "Delete this page load from history?"
+  }
+}

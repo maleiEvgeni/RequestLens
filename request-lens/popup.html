@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Request Lens</title>
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body class="popup">
+  <div class="bar"><div class="brand"><img src="icons/48.png" width="28" height="28" alt="">Request Lens</div><span id="state"></span></div>
+  <div id="error" role="alert" hidden></div>
+  <section class="card">
+    <strong id="host"></strong>
+    <p id="description"></p>
+    <div class="metrics" id="stats" hidden>
+      <div><span data-i18n="total"></span><b id="total"></b></div>
+      <div><span data-i18n="unique"></span><b id="unique"></b></div>
+      <div><span data-i18n="repeats"></span><b id="repeats"></b></div>
+    </div>
+    <div id="httpSummary" class="bar" hidden>
+      <span data-i18n="httpErrors"></span><div id="httpCounts" class="httpCounts"></div>
+    </div>
+    <div class="popupActions">
+      <button class="primary" id="run" disabled></button>
+      <button id="pause" hidden data-i18n="pause"></button>
+    </div>
+  </section>
+  <div class="bar popupNav"><button id="history" data-i18n="history"></button><button id="settings"><span data-i18n="settings"></span></button></div>
+  <script type="module" src="popup.js"></script>
+</body></html>

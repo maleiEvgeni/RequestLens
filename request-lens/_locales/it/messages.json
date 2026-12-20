@@ -1,0 +1,335 @@
+{
+  "name": {
+    "message": "Request Lens — Richieste duplicate"
+  },
+  "description": {
+    "message": "Rileva richieste duplicate ed errori HTTP 4xx/5xx sui siti scelti. Pulisce la cronologia locale a orari prestabiliti."
+  },
+  "copyUrl": {
+    "message": "Copia URL completo"
+  },
+  "urlCopied": {
+    "message": "URL copiato"
+  },
+  "copyFailed": {
+    "message": "Impossibile copiare l’URL"
+  },
+  "urlUnavailable": {
+    "message": "URL completo non disponibile. Ricarica la pagina per creare una nuova voce."
+  },
+  "quickTime": {
+    "message": "Filtri temporali rapidi"
+  },
+  "allTime": {
+    "message": "Tutto il periodo"
+  },
+  "today": {
+    "message": "Oggi"
+  },
+  "yesterday": {
+    "message": "Ieri"
+  },
+  "futureTime": {
+    "message": "Non è possibile selezionare una data o un’ora futura."
+  },
+  "loadFrom": {
+    "message": "Caricamenti da"
+  },
+  "loadTo": {
+    "message": "Fino a"
+  },
+  "exportCsv": {
+    "message": "Esporta CSV"
+  },
+  "csvNotice": {
+    "message": "Ora locale. Il CSV include tutti i risultati filtrati con codici di risposta e URL completi. I parametri possono contenere dati sensibili."
+  },
+  "invalidRange": {
+    "message": "Controlla date e orari. La fine non può precedere l’inizio."
+  },
+  "csvFailed": {
+    "message": "Impossibile creare il CSV"
+  },
+  "urlPrivacy": {
+    "message": "Le parti nascoste degli URL delle pagine e delle richieste duplicate o non riuscite vengono cifrate e salvate in locale fino alla rimozione della voce. I link copiati possono contenere dati sensibili."
+  },
+  "httpErrors": {
+    "message": "Errori HTTP"
+  },
+  "allLoads": {
+    "message": "Tutti i caricamenti"
+  },
+  "resetFilters": {
+    "message": "Azzera filtri"
+  },
+  "initiator": {
+    "message": "Iniziatore"
+  },
+  "settings": {
+    "message": "Impostazioni"
+  },
+  "history": {
+    "message": "Cronologia caricamenti"
+  },
+  "clear": {
+    "message": "Cancella cronologia"
+  },
+  "search": {
+    "message": "Cerca pagina o richiesta"
+  },
+  "only": {
+    "message": "Solo con duplicati"
+  },
+  "previous": {
+    "message": "Indietro"
+  },
+  "next": {
+    "message": "Avanti"
+  },
+  "remove": {
+    "message": "Elimina voce"
+  },
+  "total": {
+    "message": "Richieste"
+  },
+  "unique": {
+    "message": "Uniche"
+  },
+  "repeats": {
+    "message": "Duplicate"
+  },
+  "rate": {
+    "message": "% duplicate"
+  },
+  "groups": {
+    "message": "Richieste ripetute"
+  },
+  "catchup": {
+    "message": "Se Chrome è chiuso, la pulizia avverrà al prossimo avvio."
+  },
+  "edit": {
+    "message": "Modifica"
+  },
+  "close": {
+    "message": "Chiudi"
+  },
+  "language": {
+    "message": "Lingua dell’interfaccia"
+  },
+  "auto": {
+    "message": "Automatica"
+  },
+  "enabled": {
+    "message": "Analizza i nuovi caricamenti"
+  },
+  "domains": {
+    "message": "Domini del sito e dell’API"
+  },
+  "domainsHelp": {
+    "message": "Separa i domini con virgole o a capo. *.example.com include il dominio e i suoi sottodomini. L’accesso riguarda HTTP e HTTPS su tutte le porte."
+  },
+  "kind": {
+    "message": "Includi"
+  },
+  "all": {
+    "message": "Tutte le risorse"
+  },
+  "api": {
+    "message": "Solo Fetch / XHR"
+  },
+  "window": {
+    "message": "Durata dell’analisi"
+  },
+  "daily": {
+    "message": "Pulizia quotidiana"
+  },
+  "retention": {
+    "message": "Elimina"
+  },
+  "never": {
+    "message": "Non eliminare"
+  },
+  "everything": {
+    "message": "Tutta la cronologia"
+  },
+  "older": {
+    "message": "Più di {days}"
+  },
+  "time": {
+    "message": "Ora locale"
+  },
+  "privacy": {
+    "message": "La pulizia in sospeso avviene all’avvio di Chrome. La cronologia rimane sul dispositivo. I percorsi URL sono visibili, i valori dei parametri sono nascosti."
+  },
+  "cancel": {
+    "message": "Annulla"
+  },
+  "save": {
+    "message": "Salva"
+  },
+  "pause": {
+    "message": "Sospendi su tutti i siti"
+  },
+  "noAccess": {
+    "message": "Accesso negato"
+  },
+  "noDomains": {
+    "message": "Nessun dominio"
+  },
+  "running": {
+    "message": "Analisi attiva"
+  },
+  "paused": {
+    "message": "In pausa"
+  },
+  "reloadError": {
+    "message": "Impossibile ricaricare la scheda originale. Apri il sito e riprova."
+  },
+  "accessError": {
+    "message": "Chrome ha negato l’accesso. Controlla le autorizzazioni del sito."
+  },
+  "invalidDomain": {
+    "message": "Inserisci un dominio come shop.example.com o *.example.com"
+  },
+  "invalidSettings": {
+    "message": "Controlla le impostazioni."
+  },
+  "storageError": {
+    "message": "Impossibile salvare la cronologia."
+  },
+  "error": {
+    "message": "Errore dell’estensione"
+  },
+  "openPage": {
+    "message": "Apri una pagina web"
+  },
+  "unsupported": {
+    "message": "Le pagine interne di Chrome non possono essere analizzate."
+  },
+  "addHelp": {
+    "message": "Aggiungi il dominio e ricarica la pagina. Puoi aggiungere un dominio API separato nelle impostazioni."
+  },
+  "reloadHelp": {
+    "message": "Dopo aver ricaricato, le richieste saranno registrate per {duration}."
+  },
+  "configureDomains": {
+    "message": "Configura domini"
+  },
+  "addReload": {
+    "message": "Aggiungi dominio e ricarica"
+  },
+  "enableReload": {
+    "message": "Attiva e ricarica"
+  },
+  "reload": {
+    "message": "Ricarica e analizza"
+  },
+  "analyzing": {
+    "message": "Analisi in corso…"
+  },
+  "loaded": {
+    "message": "Caricamento"
+  },
+  "calls": {
+    "message": "Chiamate"
+  },
+  "signature": {
+    "message": "Impronta"
+  },
+  "times": {
+    "message": "Tempo dall’inizio del caricamento in ms"
+  },
+  "first": {
+    "message": "Prime 100"
+  },
+  "noDuplicates": {
+    "message": "Nessun duplicato rilevato"
+  },
+  "fromCache": {
+    "message": "Dalla cache"
+  },
+  "byType": {
+    "message": "Per tipo"
+  },
+  "typeImages": {
+    "message": "Immagini"
+  },
+  "typeFonts": {
+    "message": "Caratteri"
+  },
+  "typeMedia": {
+    "message": "Multimedia"
+  },
+  "typeOther": {
+    "message": "Altro"
+  },
+  "callStack": {
+    "message": "Stack delle chiamate"
+  },
+  "stackUnavailable": {
+    "message": "Stack non disponibile per questa chiamata"
+  },
+  "cacheAdded": {
+    "message": "Risorse aggiuntive dalla cache — {count}"
+  },
+  "noRequests": {
+    "message": "Nessuna richiesta visibile in questo intervallo. Controlla i domini e la modalità di acquisizione. Alcuni caricamenti dalla cache potrebbero non essere visibili."
+  },
+  "skipped": {
+    "message": "Richieste ignorate con file o corpo non disponibile"
+  },
+  "note": {
+    "message": "I duplicati hanno lo stesso metodo, URL completo e corpo della richiesta. I valori dei parametri sono nascosti. Le ripetizioni possono essere intenzionali."
+  },
+  "off": {
+    "message": "Pulizia automatica disattivata"
+  },
+  "scheduled": {
+    "message": "Pulizia quotidiana alle {time}"
+  },
+  "keep": {
+    "message": "Conserva per {days}"
+  },
+  "clearAll": {
+    "message": "Elimina tutto"
+  },
+  "notFound": {
+    "message": "Nessun risultato"
+  },
+  "grant": {
+    "message": "Consenti accesso"
+  },
+  "startDomain": {
+    "message": "Inizia con un dominio"
+  },
+  "waiting": {
+    "message": "In attesa del primo caricamento"
+  },
+  "filterHelp": {
+    "message": "Modifica la ricerca o disattiva il filtro dei duplicati."
+  },
+  "setupHelp": {
+    "message": "Inserisci i domini del sito e dell’API nelle impostazioni e ricarica la pagina."
+  },
+  "waitHelp": {
+    "message": "Ricarica una pagina di un dominio selezionato. Qui vedrai i risultati di ogni caricamento."
+  },
+  "addDomain": {
+    "message": "Aggiungi dominio"
+  },
+  "configure": {
+    "message": "Configura analisi"
+  },
+  "saveChanges": {
+    "message": "Salvare le modifiche alle impostazioni?"
+  },
+  "discardChanges": {
+    "message": "Non salvare"
+  },
+  "confirmClear": {
+    "message": "Cancellare la cronologia di tutti i domini, comprese le voci nascoste dai filtri?"
+  },
+  "confirmRemove": {
+    "message": "Eliminare questo caricamento dalla cronologia?"
+  }
+}

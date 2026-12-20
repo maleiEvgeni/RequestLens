@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Find duplicate HTTP requests and 4xx or 5xx errors in Chrome. Compare Fetch and XHR call stacks on the sites you choose.">
+  <title>Request Lens — Duplicate requests in Chrome</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="icon.png" alt="" width="36" height="36">Request Lens</a>
+      <nav aria-label="Main"><a href="#start">Get started</a><a href="#support">Support</a><a href="privacy.html">Privacy policy</a></nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="headline">
+      <div>
+        <p class="eyebrow"><span class="dot"></span>Chrome extension</p>
+        <h1 id="headline">Why did that request <span>run twice?</span></h1>
+        <p class="lead">Compare the calls behind a page load. Request Lens groups duplicate requests, shows available JavaScript call stacks and logs HTTP errors on the sites you choose.</p>
+        <div class="links"><a class="button" href="#start">Get started <span aria-hidden="true">↓</span></a><a href="privacy.html">Read the privacy policy</a></div>
+      </div>
+      <figure class="example">
+        <figcaption><span>Example page load</span><code>shop.example.com</code></figcaption>
+        <div class="endpoint"><span class="method">GET</span><code>/api/cart</code><span class="count">+1 repeat</span></div>
+        <div class="timeline" aria-hidden="true">
+          <div class="ruler"><span>0 ms</span><span>100</span><span>200</span><span>300</span><span>400</span></div>
+          <div class="tracks"><i></i><i></i></div>
+        </div>
+        <div class="trace">
+          <span class="call">#1</span><div><strong>loadCart</strong><code>CartPage.js:42</code></div>
+          <div class="timing">80 ms <span>200 OK</span></div>
+        </div>
+        <div class="trace">
+          <span class="call">#2</span><div><strong>refreshCart</strong><code>CartBadge.js:18</code></div>
+          <div class="timing">125 ms <span>200 OK</span></div>
+        </div>
+        <p class="insight">Two components requested the same cart 45 ms apart.</p>
+      </figure>
+    </section>
+    <section id="start" class="band">
+      <div class="wrap">
+        <h2>Inspect your first page load</h2>
+        <ol class="steps">
+          <li><h3>Choose a site</h3><p>Open the extension on a page you want to inspect. Select <strong>Add domain and reload</strong> and approve access. Add separate API hosts in Settings.</p></li>
+          <li><h3>Compare calls</h3><p>Open <strong>Page load history</strong> and expand a group. Select #1 and #2 to compare start times and available source locations. Check for 4xx and 5xx responses.</p></li>
+          <li><h3>Export a report</h3><p>Filter by URL, method, error code or time. <strong>Export CSV</strong> includes matching results across pages. Check full URLs for sensitive values before sharing.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section class="wrap help" id="support">
+      <div>
+        <p class="eyebrow">Help &amp; support</p>
+        <h2>Using Request Lens</h2>
+        <p>Chrome 120 or later · 13 languages</p>
+        <p>For help, use the developer contact on the Request Lens listing in the Chrome Web Store. Include your Chrome version and steps to reproduce the issue. Remove private URLs, tokens and personal data.</p>
+      </div>
+      <div>
+        <details open>
+          <summary>Why is my history empty?</summary>
+          <p>Check that analysis is on and Chrome has granted access to both the page and its API. Reload the page. Try a longer capture window or choose <strong>All resources</strong>. Chrome internal pages and incognito tabs are excluded.</p>
+        </details>
+        <details>
+          <summary>What counts as a duplicate?</summary>
+          <p>Within one page load, Request Lens compares the HTTP method, full URL and available request body. Each call after the first match counts as a repeat. Polling, retries and cached resources can explain legitimate repeats.</p>
+        </details>
+        <details>
+          <summary>Why is a call stack missing?</summary>
+          <p>Stacks are available for some Fetch and XMLHttpRequest calls in the main window. Scripts, workers and asynchronous calls can limit what the extension sees. Simultaneous calls to the same URL can arrive out of order.</p>
+        </details>
+        <details>
+          <summary>How do I stop recording or delete history?</summary>
+          <p>Choose <strong>Pause on all sites</strong> to stop recording. Use <strong>Delete entry</strong> for one load or <strong>Clear history</strong> for all domains. Read about <a href="privacy.html#controls">retention and deletion</a>.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap bar"><span>Request Lens</span><nav aria-label="Footer"><a href="#support">Support</a><a href="privacy.html">Privacy policy</a></nav></div></footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+# Local editor and operating system files
+.DS_Store
+.idea/
+*.iml
+
+# Local dependency and test output
+node_modules/
+/request-lens-tests/preview.png
+/request-lens-tests/test-results/
+/request-lens-tests/playwright-report/
+
+# Extension packages, signing keys and exported browsing history
+/request-lens*.zip
+/request-lens*.crx
+*.pem
+request-lens-*.csv

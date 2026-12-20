@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="How the Request Lens Chrome extension handles browsing activity, request data, JavaScript stacks, local history and CSV exports.">
+  <title>Privacy policy — Request Lens</title>
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="icon.png" alt="" width="36" height="36">Request Lens</a>
+      <nav aria-label="Main"><a href="index.html#start">Get started</a><a href="index.html#support">Support</a><a href="privacy.html" aria-current="page">Privacy policy</a></nav>
+    </div>
+  </header>
+  <main class="wrap policy" id="main">
+    <div class="intro">
+      <p class="eyebrow">Request Lens · Chrome extension</p>
+      <h1>Privacy policy</h1>
+      <p>Last updated <time datetime="2026-12-20">December 20, 2026</time> · Extension version 1.2.0</p>
+    </div>
+    <aside>
+      <nav aria-label="On this page">
+        <strong>On this page</strong>
+        <a href="#scope">When analysis runs</a>
+        <a href="#data">Data and purpose</a>
+        <a href="#sharing">Storage and sharing</a>
+        <a href="#controls">Retention and deletion</a>
+        <a href="#permissions">Chrome permissions</a>
+        <a href="#limited-use">Limited Use</a>
+        <a href="#website">This website</a>
+        <a href="#contact">Contact and changes</a>
+      </nav>
+    </aside>
+    <article>
+      <div class="summary">
+        <strong>Your page load history stays in your Chrome profile.</strong>
+        <p>Request Lens helps you diagnose duplicate requests and HTTP errors on sites you choose. It does not upload your history to the developer or an analytics service. Links you copy and files you export can contain sensitive data.</p>
+      </div>
+      <section id="scope">
+        <h2>When analysis runs</h2>
+        <p>Opening the extension lets it read the active tab’s address to identify the site. To start recording, you select domains and grant Chrome site access. While analysis is on, subsequent page loads on those domains are recorded automatically. A wildcard such as <code>*.example.com</code> includes the base domain and its subdomains, over HTTP and HTTPS on all ports.</p>
+        <p>Each capture lasts 5, 10, 15 or 30 seconds, with a default of 15 seconds. A response to an eligible request may update its record later. Request Lens does not import your existing Chrome browsing history or run in incognito mode.</p>
+      </section>
+      <section id="data">
+        <h2>What the extension handles and why</h2>
+        <dl>
+          <dt>Page and request addresses</dt>
+          <dd>Request Lens reads page URLs and request URLs, including query values, to group matching calls and show the page where they occurred. It keeps page addresses and the addresses of duplicate requests and HTTP errors for history, copying and export. Paths and parameters may contain names, identifiers, search terms or access tokens.</dd>
+          <dt>Request details</dt>
+          <dd>Methods, initiating origins, resource types, timestamps, HTTP status codes, cache indicators, request fingerprints and counts help distinguish repeated requests, identify failures and compare page loads. The extension also reads resource timing information to identify cached assets.</dd>
+          <dt>Request bodies</dt>
+          <dd>When Chrome provides form data or raw request bytes, Request Lens processes them in memory to compare requests. This can include information you submit to a site. It uses a fingerprint for matching and does not save raw request bodies, response bodies, headers or cookies in history.</dd>
+          <dt>JavaScript call stacks</dt>
+          <dd>During capture, the extension temporarily wraps Fetch and XMLHttpRequest in the main window. It uses function names, script origins and paths, line numbers and columns to show where duplicate calls started. It strips query strings and fragments from script locations. Only duplicate groups retain available stacks.</dd>
+          <dt>Preferences and working data</dt>
+          <dd>Selected domains, language, capture options and cleanup settings persist in the current profile. Temporary tab, document and request identifiers help associate activity and late responses with the correct page load.</dd>
+        </dl>
+      </section>
+      <section id="sharing">
+        <h2>Storage and sharing</h2>
+        <p>Request Lens uses local Chrome storage, session storage and IndexedDB. It has no account system, developer-operated data server, advertising SDK or analytics service. It does not sync history through Chrome Sync or give the developer remote access to your records.</p>
+        <p><strong>URL protection.</strong> The interface masks query values. When the stored full URL differs from the displayed address, the extension encrypts the full copy with AES-GCM after removing embedded usernames and passwords. The key stays in the same profile. Visible paths, query names and other diagnostic fields remain readable in local history.</p>
+        <p><strong>Scripts on the inspected page.</strong> To match calls with network events, the extension passes stack frames, a timestamp and a temporary method-and-URL fingerprint through a browser event on that page. Other scripts running there can observe this event. It can cover Fetch and XHR calls to other destinations, even when those destinations are outside your saved domain list. The event excludes the raw request URL, request body and headers. Only matching requests on permitted domains can add stacks to history.</p>
+        <p><strong>Copies and exports.</strong> When you choose to copy a URL or export a CSV, the extension writes data to your clipboard or a downloaded file. Full query values can appear in both. CSV files omit call stacks. Other applications with access to the clipboard or file, and people you share them with, may see those values. Review the contents before sharing.</p>
+      </section>
+      <section id="controls">
+        <h2>Retention and deletion</h2>
+        <p>By default, daily cleanup removes records older than seven days at 03:00 local time. If Chrome is closed, missed cleanup runs on the next startup. In Settings, choose a retention period of 1, 3, 7, 14, 30 or 90 days, delete all history daily, or turn off automatic deletion. With cleanup off, records remain until removed.</p>
+        <ul>
+          <li><strong>Pause on all sites</strong> stops analysis and keeps existing records. You can also remove domains in Settings or revoke site access in Chrome.</li>
+          <li><strong>Delete entry</strong> removes one page load, including its saved URLs, errors and stacks.</li>
+          <li><strong>Clear history</strong> removes all saved loads, including entries hidden by filters. Your preferences remain available.</li>
+        </ul>
+        <p>Manage downloads and clipboard history separately. Clearing extension history cannot recall copies you have already made or shared.</p>
+      </section>
+      <section id="permissions">
+        <h2>Why Chrome permissions are needed</h2>
+        <dl class="permissions">
+          <dt>Site access</dt><dd>Observe page and API traffic for the domains you approve.</dd>
+          <dt><code>activeTab</code></dt><dd>Identify the site when you open the extension.</dd>
+          <dt><code>webRequest</code></dt><dd>Match requests and record response status and timing.</dd>
+          <dt><code>scripting</code></dt><dd>Identify page loads, supplement cached asset counts and capture available call stacks.</dd>
+          <dt><code>storage</code></dt><dd>Keep settings, cleanup schedules and session state in Chrome.</dd>
+          <dt><code>alarms</code></dt><dd>Schedule automatic history cleanup.</dd>
+        </dl>
+      </section>
+      <section id="limited-use">
+        <h2>Limited Use</h2>
+        <p>Request Lens uses information obtained through Google APIs in compliance with the Chrome Web Store User Data Policy, including its <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Limited Use requirements</a>. It uses this information solely to provide the request diagnostics described here. It does not sell user data or use it for advertising, credit scoring or lending decisions.</p>
+      </section>
+      <section id="website">
+        <h2>This website</h2>
+        <p>This static site uses no analytics, tracking scripts or external fonts. It cannot access your extension history. GitHub hosts the site and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">logs visitors’ IP addresses for security</a>. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details.</p>
+      </section>
+      <section id="contact">
+        <h2>Contact and changes</h2>
+        <p>For privacy questions, use the developer contact on the Request Lens listing in the Chrome Web Store. Please omit private URLs, request bodies, tokens and unredacted exports. For help with settings, see <a href="index.html#support">support</a>.</p>
+        <p>Changes to this policy will appear here with a revised date and extension version.</p>
+      </section>
+    </article>
+  </main>
+  <footer><div class="wrap bar"><a href="index.html">Request Lens</a><nav aria-label="Footer"><a href="index.html#support">Support</a><a href="#main">Back to top ↑</a></nav></div></footer>
+</body>
+</html>

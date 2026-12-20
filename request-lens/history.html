@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request Lens</title>
+  <link rel="icon" href="icons/32.png">
+  <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <div class="headerTitle">
+    <div class="brand"><img src="icons/48.png" width="30" height="30" alt="">Request Lens</div>
+    <h1 data-i18n="history"></h1>
+  </div>
+  <span id="state"></span>
+  <button class="link danger" id="clear" data-i18n="clear"></button>
+  <button id="settings"><svg viewBox="0 0 24 24"><path d="M3 7h3m6 0h9M3 17h9m6 0h3"/><circle cx="9" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></svg><span data-i18n="settings"></span></button>
+</div></header>
+<main class="wrap">
+  <div id="error" role="alert" hidden></div>
+  <div class="card historyTools" role="search" data-label="history">
+    <div class="historySearch">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input id="search" type="search" data-label="search">
+    </div>
+    <select id="loadFilter" data-label="history">
+      <option value="" data-i18n="allLoads"></option>
+      <option value="duplicates" data-i18n="only"></option>
+      <option value="errors">HTTP 4xx / 5xx</option>
+      <option value="4">HTTP 4xx</option>
+      <option value="5">HTTP 5xx</option>
+      <option value="duplicates:errors" data-http="4xx / 5xx"></option>
+      <option value="duplicates:4" data-http="4xx"></option>
+      <option value="duplicates:5" data-http="5xx"></option>
+    </select>
+    <div class="period">
+      <label><span data-i18n="loadFrom"></span><input type="datetime-local" id="from" step="60"></label>
+      <label><span data-i18n="loadTo"></span><input type="datetime-local" id="to" step="60"></label>
+      <div class="quickRange" role="group" aria-labelledby="quickLabel">
+        <span id="quickLabel" data-i18n="quickTime"></span>
+        <div class="quickTimes">
+          <button type="button" data-period="all" data-i18n="allTime" aria-pressed="true"></button>
+          <button type="button" data-period="5"></button>
+          <button type="button" data-period="15"></button>
+          <button type="button" data-period="30"></button>
+          <button type="button" data-period="60"></button>
+          <button type="button" data-period="360"></button>
+          <button type="button" data-period="1440"></button>
+          <button type="button" data-period="today" data-i18n="today"></button>
+          <button type="button" data-period="yesterday" data-i18n="yesterday"></button>
+        </div>
+      </div>
+    </div>
+    <div class="filterActions">
+      <button id="resetFilters" class="link" data-i18n="resetFilters" disabled></button>
+      <button id="exportCsv" class="primary" disabled aria-describedby="csvNotice">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+        <span data-i18n="exportCsv"></span>
+      </button>
+    </div>
+    <p id="csvNotice" data-i18n="csvNotice"></p>
+    <p id="rangeError" role="alert" hidden></p>
+  </div>
+  <section class="layout">
+    <aside class="card">
+      <div id="rows"></div>
+      <nav class="bar" id="pager" hidden>
+        <button id="previous" data-i18n="previous"></button><span id="number"></span><button id="next" data-i18n="next"></button>
+      </nav>
+    </aside>
+    <div>
+      <section id="empty" class="card">
+        <img src="icons/128.png" alt="" width="58" height="58">
+        <h2 id="emptyTitle"></h2>
+        <p id="guide"></p>
+        <button id="start" class="primary"></button>
+      </section>
+      <section id="detail" class="card" hidden>
+        <div class="bar"><span id="date"></span><button id="remove" class="link danger" data-i18n="remove"></button></div>
+        <div class="pageAddress">
+          <h2 id="page"></h2>
+          <button type="button" class="copyUrl" id="copyPage" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h1"/></svg>
+            <span data-i18n="copyUrl"></span>
+          </button>
+        </div>
+        <div class="loadSummary">
+          <div class="metrics">
+            <div><span data-i18n="total"></span><b id="total"></b></div>
+            <div><span data-i18n="fromCache"></span><b id="cached"></b></div>
+            <div><span data-i18n="unique"></span><b id="unique"></b></div>
+            <div><span data-i18n="repeats"></span><b id="repeats"></b></div>
+            <div><span data-i18n="rate"></span><b id="rate"></b></div>
+          </div>
+          <div class="typeSummary" id="typeSummary" hidden>
+            <span id="typeLabel" data-i18n="byType"></span>
+            <ul id="requestTypes" aria-labelledby="typeLabel"></ul>
+          </div>
+        </div>
+        <section id="httpLog" hidden>
+          <div class="bar"><h3 data-i18n="httpErrors"></h3><div id="httpCounts" class="httpCounts"></div></div>
+          <ul id="httpEntries" data-label="httpErrors"></ul>
+        </section>
+        <section id="duplicateLog">
+          <div class="bar"><h3 data-i18n="groups"></h3><span id="scope"></span></div>
+          <div id="groups"></div>
+          <p id="note" class="muted"></p>
+        </section>
+      </section>
+      <div class="foot"><div><span id="cleanup"></span><div id="catchup" data-i18n="catchup"></div></div><button id="schedule" class="link" data-i18n="edit"></button></div>
+    </div>
+  </section>
+</main>
+<div role="status" id="copyStatus" aria-live="polite" hidden></div>
+<dialog id="prefs" aria-labelledby="prefsTitle">
+  <form id="form">
+    <div class="bar"><h2 id="prefsTitle" data-i18n="settings"></h2><button class="link close" type="button" data-label="close" id="close">×</button></div>
+    <div id="prefsFields">
+      <label class="field"><span data-i18n="language"></span><select id="language"></select></label>
+      <label class="switch"><input type="checkbox" id="enabled"><span data-i18n="enabled"></span></label>
+      <label class="field" for="domains" data-i18n="domains"></label>
+      <textarea id="domains" rows="3" placeholder="shop.example.com&#10;api.example.com" spellcheck="false"></textarea>
+      <p data-i18n="domainsHelp"></p>
+      <div class="pair">
+        <label><span data-i18n="kind"></span><select id="kind"><option value="all" data-i18n="all"></option><option value="api" data-i18n="api"></option></select></label>
+        <label><span data-i18n="window"></span><select id="seconds"><option value="5"></option><option value="10"></option><option value="15"></option><option value="30"></option></select></label>
+      </div>
+      <hr>
+      <h3 data-i18n="daily"></h3>
+      <div class="pair">
+        <label><span data-i18n="retention"></span><select id="retention">
+          <option value="-1" data-i18n="never"></option><option value="0" data-i18n="everything"></option>
+          <option value="1"></option><option value="3"></option>
+          <option value="7"></option><option value="14"></option>
+          <option value="30"></option><option value="90"></option>
+        </select></label>
+        <label><span data-i18n="time"></span><input type="time" required id="time"></label>
+      </div>
+      <p data-i18n="privacy"></p>
+      <p data-i18n="urlPrivacy"></p>
+    </div>
+    <footer>
+      <div id="formError" role="alert" hidden></div>
+      <div class="bar actions"><button type="button" id="cancel" data-i18n="cancel"></button><button type="submit" class="primary" data-i18n="save"></button></div>
+    </footer>
+  </form>
+</dialog>
+<dialog id="savePrompt" aria-labelledby="savePromptTitle">
+  <h2 id="savePromptTitle" data-i18n="saveChanges"></h2>
+  <div class="bar actions">
+    <button type="button" class="link danger" id="discardChanges" data-i18n="discardChanges"></button>
+    <button type="button" id="keepEditing" data-i18n="cancel" autofocus></button>
+    <button type="button" class="primary" id="confirmSave" data-i18n="save"></button>
+  </div>
+</dialog>
+<script type="module" src="history.js"></script>
+</body></html>

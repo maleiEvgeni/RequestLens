@@ -1,0 +1,335 @@
+{
+  "name": {
+    "message": "Request Lens — powtarzające się żądania"
+  },
+  "description": {
+    "message": "Wykrywa duplikaty żądań i błędy HTTP 4xx/5xx na wybranych stronach. Czyści lokalną historię według harmonogramu."
+  },
+  "copyUrl": {
+    "message": "Kopiuj pełny adres URL"
+  },
+  "urlCopied": {
+    "message": "Skopiowano adres URL"
+  },
+  "copyFailed": {
+    "message": "Nie udało się skopiować adresu URL"
+  },
+  "urlUnavailable": {
+    "message": "Pełny adres URL jest niedostępny. Odśwież stronę, aby utworzyć nowy wpis."
+  },
+  "quickTime": {
+    "message": "Szybkie filtry czasu"
+  },
+  "allTime": {
+    "message": "Cały okres"
+  },
+  "today": {
+    "message": "Dzisiaj"
+  },
+  "yesterday": {
+    "message": "Wczoraj"
+  },
+  "futureTime": {
+    "message": "Nie można wybrać daty ani godziny w przyszłości."
+  },
+  "loadFrom": {
+    "message": "Wczytania od"
+  },
+  "loadTo": {
+    "message": "Do"
+  },
+  "exportCsv": {
+    "message": "Eksportuj CSV"
+  },
+  "csvNotice": {
+    "message": "Czas lokalny. CSV zawiera wszystkie przefiltrowane wyniki z kodami odpowiedzi i pełnymi adresami URL. Parametry mogą zawierać poufne dane."
+  },
+  "invalidRange": {
+    "message": "Sprawdź daty i godziny. Koniec nie może być wcześniejszy niż początek."
+  },
+  "csvFailed": {
+    "message": "Nie udało się utworzyć CSV"
+  },
+  "urlPrivacy": {
+    "message": "Ukryte części adresów URL stron oraz powtarzających się i nieudanych żądań są przechowywane lokalnie w postaci zaszyfrowanej do czasu usunięcia wpisu. Skopiowane linki mogą zawierać poufne dane."
+  },
+  "httpErrors": {
+    "message": "Błędy HTTP"
+  },
+  "allLoads": {
+    "message": "Wszystkie wczytania"
+  },
+  "resetFilters": {
+    "message": "Wyczyść filtry"
+  },
+  "initiator": {
+    "message": "Inicjator"
+  },
+  "settings": {
+    "message": "Ustawienia"
+  },
+  "history": {
+    "message": "Historia wczytywania stron"
+  },
+  "clear": {
+    "message": "Wyczyść historię"
+  },
+  "search": {
+    "message": "Znajdź stronę lub żądanie"
+  },
+  "only": {
+    "message": "Tylko z duplikatami"
+  },
+  "previous": {
+    "message": "Wstecz"
+  },
+  "next": {
+    "message": "Dalej"
+  },
+  "remove": {
+    "message": "Usuń wpis"
+  },
+  "total": {
+    "message": "Żądania"
+  },
+  "unique": {
+    "message": "Unikalne"
+  },
+  "repeats": {
+    "message": "Duplikaty"
+  },
+  "rate": {
+    "message": "Udział duplikatów"
+  },
+  "groups": {
+    "message": "Powtarzające się żądania"
+  },
+  "catchup": {
+    "message": "Jeśli Chrome jest zamknięty, historia zostanie wyczyszczona przy następnym uruchomieniu."
+  },
+  "edit": {
+    "message": "Zmień"
+  },
+  "close": {
+    "message": "Zamknij"
+  },
+  "language": {
+    "message": "Język interfejsu"
+  },
+  "auto": {
+    "message": "Automatycznie"
+  },
+  "enabled": {
+    "message": "Analizuj kolejne wczytania stron"
+  },
+  "domains": {
+    "message": "Domeny witryny i API"
+  },
+  "domainsHelp": {
+    "message": "Oddziel domeny przecinkami lub wpisz każdą w osobnym wierszu. Wpis *.example.com obejmuje domenę i jej subdomeny. Dostęp dotyczy HTTP i HTTPS na wszystkich portach."
+  },
+  "kind": {
+    "message": "Uwzględnij"
+  },
+  "all": {
+    "message": "Wszystkie zasoby"
+  },
+  "api": {
+    "message": "Tylko Fetch / XHR"
+  },
+  "window": {
+    "message": "Czas analizy"
+  },
+  "daily": {
+    "message": "Codzienne czyszczenie"
+  },
+  "retention": {
+    "message": "Usuń"
+  },
+  "never": {
+    "message": "Nie usuwaj"
+  },
+  "everything": {
+    "message": "Całą historię"
+  },
+  "older": {
+    "message": "Starsze niż {days}"
+  },
+  "time": {
+    "message": "Czas lokalny"
+  },
+  "privacy": {
+    "message": "Zaległe czyszczenie nastąpi po uruchomieniu Chrome. Historia pozostaje na tym urządzeniu. Ścieżki URL są widoczne, a wartości parametrów ukryte."
+  },
+  "cancel": {
+    "message": "Anuluj"
+  },
+  "save": {
+    "message": "Zapisz"
+  },
+  "pause": {
+    "message": "Wstrzymaj we wszystkich witrynach"
+  },
+  "noAccess": {
+    "message": "Brak dostępu"
+  },
+  "noDomains": {
+    "message": "Brak domen"
+  },
+  "running": {
+    "message": "Analiza aktywna"
+  },
+  "paused": {
+    "message": "Wstrzymano"
+  },
+  "reloadError": {
+    "message": "Nie udało się odświeżyć pierwotnej karty. Otwórz witrynę i spróbuj ponownie."
+  },
+  "accessError": {
+    "message": "Chrome nie przyznał dostępu. Sprawdź uprawnienia witryny."
+  },
+  "invalidDomain": {
+    "message": "Podaj domenę, np. shop.example.com lub *.example.com"
+  },
+  "invalidSettings": {
+    "message": "Sprawdź ustawienia."
+  },
+  "storageError": {
+    "message": "Nie udało się zapisać historii."
+  },
+  "error": {
+    "message": "Błąd rozszerzenia"
+  },
+  "openPage": {
+    "message": "Otwórz stronę internetową"
+  },
+  "unsupported": {
+    "message": "Nie można analizować wewnętrznych stron Chrome."
+  },
+  "addHelp": {
+    "message": "Dodaj domenę i odśwież stronę. Osobną domenę API możesz dodać w ustawieniach."
+  },
+  "reloadHelp": {
+    "message": "Po odświeżeniu żądania będą rejestrowane przez {duration}."
+  },
+  "configureDomains": {
+    "message": "Ustaw domeny"
+  },
+  "addReload": {
+    "message": "Dodaj domenę i odśwież"
+  },
+  "enableReload": {
+    "message": "Włącz i odśwież"
+  },
+  "reload": {
+    "message": "Odśwież i sprawdź"
+  },
+  "analyzing": {
+    "message": "Trwa analiza…"
+  },
+  "loaded": {
+    "message": "Wczytanie"
+  },
+  "calls": {
+    "message": "Wywołania"
+  },
+  "signature": {
+    "message": "Odcisk"
+  },
+  "times": {
+    "message": "Czas od początku wczytywania w ms"
+  },
+  "first": {
+    "message": "Pierwsze 100"
+  },
+  "noDuplicates": {
+    "message": "Nie wykryto duplikatów"
+  },
+  "fromCache": {
+    "message": "Z pamięci podręcznej"
+  },
+  "byType": {
+    "message": "Według typu"
+  },
+  "typeImages": {
+    "message": "Obrazy"
+  },
+  "typeFonts": {
+    "message": "Czcionki"
+  },
+  "typeMedia": {
+    "message": "Multimedia"
+  },
+  "typeOther": {
+    "message": "Inne"
+  },
+  "callStack": {
+    "message": "Stos wywołań"
+  },
+  "stackUnavailable": {
+    "message": "Stos tego wywołania jest niedostępny"
+  },
+  "cacheAdded": {
+    "message": "Dodatkowo z pamięci podręcznej — {count}"
+  },
+  "noRequests": {
+    "message": "Brak widocznych żądań w tym okresie. Sprawdź domeny i tryb analizy. Niektóre odczyty z pamięci podręcznej mogą być niewidoczne."
+  },
+  "skipped": {
+    "message": "Pominięte żądania z plikiem lub niedostępną treścią"
+  },
+  "note": {
+    "message": "Duplikaty mają tę samą metodę, pełny URL i treść żądania. Wartości parametrów są ukryte. Powtórzenia mogą być celowe."
+  },
+  "off": {
+    "message": "Automatyczne czyszczenie wyłączone"
+  },
+  "scheduled": {
+    "message": "Codzienne czyszczenie o {time}"
+  },
+  "keep": {
+    "message": "Przechowuj przez {days}"
+  },
+  "clearAll": {
+    "message": "Usuń wszystko"
+  },
+  "notFound": {
+    "message": "Brak wyników"
+  },
+  "grant": {
+    "message": "Zezwól na dostęp"
+  },
+  "startDomain": {
+    "message": "Zacznij od domeny"
+  },
+  "waiting": {
+    "message": "Oczekiwanie na wczytanie strony"
+  },
+  "filterHelp": {
+    "message": "Zmień zapytanie lub wyłącz filtr duplikatów."
+  },
+  "setupHelp": {
+    "message": "W ustawieniach podaj domeny witryny i API, a następnie odśwież stronę."
+  },
+  "waitHelp": {
+    "message": "Odśwież stronę w wybranej domenie. Tutaj pojawią się wyniki każdego wczytania."
+  },
+  "addDomain": {
+    "message": "Dodaj domenę"
+  },
+  "configure": {
+    "message": "Skonfiguruj analizę"
+  },
+  "saveChanges": {
+    "message": "Zapisać zmiany w ustawieniach?"
+  },
+  "discardChanges": {
+    "message": "Nie zapisuj"
+  },
+  "confirmClear": {
+    "message": "Usunąć historię wszystkich domen, również wpisy ukryte przez filtry?"
+  },
+  "confirmRemove": {
+    "message": "Usunąć wpis o tym wczytaniu?"
+  }
+}

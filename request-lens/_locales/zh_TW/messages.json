@@ -1,0 +1,335 @@
+{
+  "name": {
+    "message": "Request Lens — 重複要求偵測"
+  },
+  "description": {
+    "message": "偵測指定網站上的重複要求和 HTTP 4xx/5xx 錯誤。記錄儲存在本機，可排程清理。"
+  },
+  "copyUrl": {
+    "message": "複製完整網址"
+  },
+  "urlCopied": {
+    "message": "已複製網址"
+  },
+  "copyFailed": {
+    "message": "無法複製網址"
+  },
+  "urlUnavailable": {
+    "message": "無法取得完整網址。請重新載入網頁以建立新記錄。"
+  },
+  "quickTime": {
+    "message": "快速時間篩選"
+  },
+  "allTime": {
+    "message": "所有時間"
+  },
+  "today": {
+    "message": "今天"
+  },
+  "yesterday": {
+    "message": "昨天"
+  },
+  "futureTime": {
+    "message": "無法選擇未來的日期或時間。"
+  },
+  "loadFrom": {
+    "message": "載入起始時間"
+  },
+  "loadTo": {
+    "message": "截至"
+  },
+  "exportCsv": {
+    "message": "匯出 CSV"
+  },
+  "csvNotice": {
+    "message": "使用本機時間。CSV 包含所有篩選結果、回應狀態碼和完整網址。參數可能包含敏感資訊。"
+  },
+  "invalidRange": {
+    "message": "請檢查日期和時間。結束時間不能早於開始時間。"
+  },
+  "csvFailed": {
+    "message": "無法建立 CSV"
+  },
+  "urlPrivacy": {
+    "message": "網頁、重複請求和失敗請求的網址中隱藏的部分會加密儲存在本機，直到記錄遭到刪除。複製的連結可能包含敏感資訊。"
+  },
+  "httpErrors": {
+    "message": "HTTP 錯誤"
+  },
+  "allLoads": {
+    "message": "所有載入記錄"
+  },
+  "resetFilters": {
+    "message": "重設篩選條件"
+  },
+  "initiator": {
+    "message": "發起端"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "history": {
+    "message": "網頁載入記錄"
+  },
+  "clear": {
+    "message": "清除記錄"
+  },
+  "search": {
+    "message": "搜尋網頁或要求"
+  },
+  "only": {
+    "message": "只顯示含重複要求的網頁"
+  },
+  "previous": {
+    "message": "上一頁"
+  },
+  "next": {
+    "message": "下一頁"
+  },
+  "remove": {
+    "message": "刪除記錄"
+  },
+  "total": {
+    "message": "要求總數"
+  },
+  "unique": {
+    "message": "不重複"
+  },
+  "repeats": {
+    "message": "重複要求"
+  },
+  "rate": {
+    "message": "重複率"
+  },
+  "groups": {
+    "message": "重複要求詳情"
+  },
+  "catchup": {
+    "message": "如果 Chrome 已關閉，將於下次啟動時清理。"
+  },
+  "edit": {
+    "message": "編輯"
+  },
+  "close": {
+    "message": "關閉"
+  },
+  "language": {
+    "message": "介面語言"
+  },
+  "auto": {
+    "message": "自動"
+  },
+  "enabled": {
+    "message": "分析新載入的網頁"
+  },
+  "domains": {
+    "message": "網站和 API 網域"
+  },
+  "domainsHelp": {
+    "message": "每行輸入一個網域，或以半形逗號分隔。*.example.com 包含該網域及其所有子網域。存取權適用於所有連接埠的 HTTP 和 HTTPS。"
+  },
+  "kind": {
+    "message": "分析範圍"
+  },
+  "all": {
+    "message": "所有資源"
+  },
+  "api": {
+    "message": "僅限 Fetch / XHR"
+  },
+  "window": {
+    "message": "分析時間"
+  },
+  "daily": {
+    "message": "每日清理"
+  },
+  "retention": {
+    "message": "刪除範圍"
+  },
+  "never": {
+    "message": "不刪除"
+  },
+  "everything": {
+    "message": "所有記錄"
+  },
+  "older": {
+    "message": "超過 {days} 的記錄"
+  },
+  "time": {
+    "message": "當地時間"
+  },
+  "privacy": {
+    "message": "錯過的清理工作會在啟動 Chrome 時執行。記錄僅儲存在這部裝置上。網址路徑可見，查詢參數值已隱藏。"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "pause": {
+    "message": "暫停分析所有網站"
+  },
+  "noAccess": {
+    "message": "無存取權"
+  },
+  "noDomains": {
+    "message": "尚未設定網域"
+  },
+  "running": {
+    "message": "已啟用分析"
+  },
+  "paused": {
+    "message": "已暫停"
+  },
+  "reloadError": {
+    "message": "無法重新載入原本的分頁。請開啟網站後再試一次。"
+  },
+  "accessError": {
+    "message": "Chrome 未授予存取權。請檢查網站權限。"
+  },
+  "invalidDomain": {
+    "message": "請輸入網域，例如 shop.example.com 或 *.example.com"
+  },
+  "invalidSettings": {
+    "message": "請檢查設定。"
+  },
+  "storageError": {
+    "message": "無法儲存記錄。"
+  },
+  "error": {
+    "message": "擴充功能錯誤"
+  },
+  "openPage": {
+    "message": "請開啟網頁"
+  },
+  "unsupported": {
+    "message": "無法分析 Chrome 內部網頁。"
+  },
+  "addHelp": {
+    "message": "新增此網域並重新載入網頁。您可以在設定中另行新增 API 網域。"
+  },
+  "reloadHelp": {
+    "message": "重新載入後，會記錄前 {duration} 內的要求。"
+  },
+  "configureDomains": {
+    "message": "設定網域"
+  },
+  "addReload": {
+    "message": "新增網域並重新載入"
+  },
+  "enableReload": {
+    "message": "啟用並重新載入"
+  },
+  "reload": {
+    "message": "重新載入並分析"
+  },
+  "analyzing": {
+    "message": "分析中…"
+  },
+  "loaded": {
+    "message": "網頁載入"
+  },
+  "calls": {
+    "message": "呼叫次數"
+  },
+  "signature": {
+    "message": "指紋"
+  },
+  "times": {
+    "message": "從開始載入經過的時間（毫秒）"
+  },
+  "first": {
+    "message": "前 100 次"
+  },
+  "noDuplicates": {
+    "message": "未偵測到重複要求"
+  },
+  "fromCache": {
+    "message": "來自快取"
+  },
+  "byType": {
+    "message": "依類型"
+  },
+  "typeImages": {
+    "message": "圖片"
+  },
+  "typeFonts": {
+    "message": "字型"
+  },
+  "typeMedia": {
+    "message": "媒體"
+  },
+  "typeOther": {
+    "message": "其他"
+  },
+  "callStack": {
+    "message": "呼叫堆疊"
+  },
+  "stackUnavailable": {
+    "message": "此呼叫的堆疊無法使用"
+  },
+  "cacheAdded": {
+    "message": "從快取額外偵測到 {count} 項"
+  },
+  "noRequests": {
+    "message": "此時段內沒有可見的請求。請檢查網域與擷取模式。部分從快取載入的資源可能無法偵測。"
+  },
+  "skipped": {
+    "message": "已略過包含檔案或無法讀取要求主體的要求數"
+  },
+  "note": {
+    "message": "要求方法、完整網址和要求主體都相同的要求視為重複要求。查詢參數值已隱藏。部分重複呼叫可能符合預期。"
+  },
+  "off": {
+    "message": "自動清理已關閉"
+  },
+  "scheduled": {
+    "message": "每天 {time} 清理"
+  },
+  "keep": {
+    "message": "保留 {days}"
+  },
+  "clearAll": {
+    "message": "全部刪除"
+  },
+  "notFound": {
+    "message": "找不到結果"
+  },
+  "grant": {
+    "message": "允許存取"
+  },
+  "startDomain": {
+    "message": "請先新增網域"
+  },
+  "waiting": {
+    "message": "等待首次載入網頁"
+  },
+  "filterHelp": {
+    "message": "請變更搜尋內容或關閉重複要求篩選。"
+  },
+  "setupHelp": {
+    "message": "請在設定中輸入網站和 API 網域，然後重新載入網頁。"
+  },
+  "waitHelp": {
+    "message": "請重新載入所選網域的網頁。每次載入的結果都會顯示在這裡。"
+  },
+  "addDomain": {
+    "message": "新增網域"
+  },
+  "configure": {
+    "message": "設定分析"
+  },
+  "saveChanges": {
+    "message": "要儲存設定變更嗎？"
+  },
+  "discardChanges": {
+    "message": "不儲存"
+  },
+  "confirmClear": {
+    "message": "要刪除所有網域的記錄嗎？篩選條件隱藏的記錄也會刪除。"
+  },
+  "confirmRemove": {
+    "message": "要從記錄中刪除這次載入嗎？"
+  }
+}

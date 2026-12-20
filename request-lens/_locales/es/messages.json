@@ -1,0 +1,335 @@
+{
+  "name": {
+    "message": "Request Lens — Solicitudes duplicadas"
+  },
+  "description": {
+    "message": "Detecta solicitudes duplicadas y errores HTTP 4xx/5xx en sitios elegidos. Programa la limpieza del historial local."
+  },
+  "copyUrl": {
+    "message": "Copiar URL completa"
+  },
+  "urlCopied": {
+    "message": "URL copiada"
+  },
+  "copyFailed": {
+    "message": "No se pudo copiar la URL"
+  },
+  "urlUnavailable": {
+    "message": "La URL completa no está disponible. Recarga la página para crear una nueva entrada."
+  },
+  "quickTime": {
+    "message": "Filtros rápidos de tiempo"
+  },
+  "allTime": {
+    "message": "Todo el historial"
+  },
+  "today": {
+    "message": "Hoy"
+  },
+  "yesterday": {
+    "message": "Ayer"
+  },
+  "futureTime": {
+    "message": "No se puede elegir una fecha u hora futura."
+  },
+  "loadFrom": {
+    "message": "Cargas desde"
+  },
+  "loadTo": {
+    "message": "Hasta"
+  },
+  "exportCsv": {
+    "message": "Exportar CSV"
+  },
+  "csvNotice": {
+    "message": "Hora local. El CSV incluye todos los resultados filtrados con códigos de respuesta y URL completas. Los parámetros pueden contener datos confidenciales."
+  },
+  "invalidRange": {
+    "message": "Revisa las fechas y horas. El final no puede ser anterior al inicio."
+  },
+  "csvFailed": {
+    "message": "No se pudo crear el CSV"
+  },
+  "urlPrivacy": {
+    "message": "Las partes ocultas de las URL de las páginas, solicitudes duplicadas y solicitudes fallidas se cifran y se guardan localmente hasta que se elimina la entrada. Los enlaces copiados pueden contener datos confidenciales."
+  },
+  "httpErrors": {
+    "message": "Errores HTTP"
+  },
+  "allLoads": {
+    "message": "Todas las cargas"
+  },
+  "resetFilters": {
+    "message": "Restablecer filtros"
+  },
+  "initiator": {
+    "message": "Iniciador"
+  },
+  "settings": {
+    "message": "Configuración"
+  },
+  "history": {
+    "message": "Historial de cargas"
+  },
+  "clear": {
+    "message": "Borrar historial"
+  },
+  "search": {
+    "message": "Buscar página o solicitud"
+  },
+  "only": {
+    "message": "Solo con duplicados"
+  },
+  "previous": {
+    "message": "Anterior"
+  },
+  "next": {
+    "message": "Siguiente"
+  },
+  "remove": {
+    "message": "Eliminar registro"
+  },
+  "total": {
+    "message": "Solicitudes"
+  },
+  "unique": {
+    "message": "Únicas"
+  },
+  "repeats": {
+    "message": "Duplicadas"
+  },
+  "rate": {
+    "message": "% duplicadas"
+  },
+  "groups": {
+    "message": "Solicitudes repetidas"
+  },
+  "catchup": {
+    "message": "Si Chrome está cerrado, la limpieza se hará al volver a abrirlo."
+  },
+  "edit": {
+    "message": "Editar"
+  },
+  "close": {
+    "message": "Cerrar"
+  },
+  "language": {
+    "message": "Idioma de la interfaz"
+  },
+  "auto": {
+    "message": "Automático"
+  },
+  "enabled": {
+    "message": "Analizar nuevas cargas"
+  },
+  "domains": {
+    "message": "Dominios del sitio y de la API"
+  },
+  "domainsHelp": {
+    "message": "Separa los dominios con comas o saltos de línea. *.example.com incluye el dominio y sus subdominios. El acceso abarca HTTP y HTTPS en todos los puertos."
+  },
+  "kind": {
+    "message": "Incluir"
+  },
+  "all": {
+    "message": "Todos los recursos"
+  },
+  "api": {
+    "message": "Solo Fetch / XHR"
+  },
+  "window": {
+    "message": "Duración del análisis"
+  },
+  "daily": {
+    "message": "Limpieza diaria"
+  },
+  "retention": {
+    "message": "Eliminar"
+  },
+  "never": {
+    "message": "No eliminar"
+  },
+  "everything": {
+    "message": "Todo el historial"
+  },
+  "older": {
+    "message": "Más de {days}"
+  },
+  "time": {
+    "message": "Hora local"
+  },
+  "privacy": {
+    "message": "La limpieza pendiente se realiza al abrir Chrome. El historial se guarda en este dispositivo. Las rutas URL son visibles y los valores de los parámetros se ocultan."
+  },
+  "cancel": {
+    "message": "Cancelar"
+  },
+  "save": {
+    "message": "Guardar"
+  },
+  "pause": {
+    "message": "Pausar en todos los sitios"
+  },
+  "noAccess": {
+    "message": "Sin acceso"
+  },
+  "noDomains": {
+    "message": "Sin dominios"
+  },
+  "running": {
+    "message": "Análisis activo"
+  },
+  "paused": {
+    "message": "En pausa"
+  },
+  "reloadError": {
+    "message": "No se pudo recargar la pestaña original. Abre el sitio e inténtalo de nuevo."
+  },
+  "accessError": {
+    "message": "Chrome no concedió acceso. Revisa los permisos del sitio."
+  },
+  "invalidDomain": {
+    "message": "Escribe un dominio como shop.example.com o *.example.com"
+  },
+  "invalidSettings": {
+    "message": "Revisa la configuración."
+  },
+  "storageError": {
+    "message": "No se pudo guardar el historial."
+  },
+  "error": {
+    "message": "Error de la extensión"
+  },
+  "openPage": {
+    "message": "Abre una página web"
+  },
+  "unsupported": {
+    "message": "No se pueden analizar las páginas internas de Chrome."
+  },
+  "addHelp": {
+    "message": "Añade este dominio y recarga la página. Puedes añadir el dominio de la API en la configuración."
+  },
+  "reloadHelp": {
+    "message": "Tras recargar, se registrarán las solicitudes durante {duration}."
+  },
+  "configureDomains": {
+    "message": "Configurar dominios"
+  },
+  "addReload": {
+    "message": "Añadir dominio y recargar"
+  },
+  "enableReload": {
+    "message": "Activar y recargar"
+  },
+  "reload": {
+    "message": "Recargar y analizar"
+  },
+  "analyzing": {
+    "message": "Analizando…"
+  },
+  "loaded": {
+    "message": "Carga"
+  },
+  "calls": {
+    "message": "Llamadas"
+  },
+  "signature": {
+    "message": "Huella"
+  },
+  "times": {
+    "message": "Tiempo desde el inicio de la carga en ms"
+  },
+  "first": {
+    "message": "Primeras 100"
+  },
+  "noDuplicates": {
+    "message": "No se detectaron duplicados"
+  },
+  "fromCache": {
+    "message": "Desde la caché"
+  },
+  "byType": {
+    "message": "Por tipo"
+  },
+  "typeImages": {
+    "message": "Imágenes"
+  },
+  "typeFonts": {
+    "message": "Fuentes"
+  },
+  "typeMedia": {
+    "message": "Multimedia"
+  },
+  "typeOther": {
+    "message": "Otros"
+  },
+  "callStack": {
+    "message": "Pila de llamadas"
+  },
+  "stackUnavailable": {
+    "message": "Pila no disponible para esta llamada"
+  },
+  "cacheAdded": {
+    "message": "Recursos adicionales de la caché — {count}"
+  },
+  "noRequests": {
+    "message": "No se ven solicitudes en este intervalo. Revisa los dominios y el modo de captura. Algunas cargas desde la caché pueden no estar disponibles."
+  },
+  "skipped": {
+    "message": "Solicitudes omitidas por contener archivos o no tener el cuerpo disponible"
+  },
+  "note": {
+    "message": "Los duplicados comparten método, URL completa y cuerpo. Los valores de los parámetros se ocultan. Las repeticiones pueden ser intencionadas."
+  },
+  "off": {
+    "message": "Limpieza automática desactivada"
+  },
+  "scheduled": {
+    "message": "Limpieza diaria a las {time}"
+  },
+  "keep": {
+    "message": "Conservar durante {days}"
+  },
+  "clearAll": {
+    "message": "Eliminar todo"
+  },
+  "notFound": {
+    "message": "Sin resultados"
+  },
+  "grant": {
+    "message": "Permitir acceso"
+  },
+  "startDomain": {
+    "message": "Empieza con un dominio"
+  },
+  "waiting": {
+    "message": "Esperando la primera carga"
+  },
+  "filterHelp": {
+    "message": "Cambia la búsqueda o desactiva el filtro de duplicados."
+  },
+  "setupHelp": {
+    "message": "Indica los dominios del sitio y de la API en la configuración y recarga la página."
+  },
+  "waitHelp": {
+    "message": "Recarga una página de un dominio seleccionado. Aquí aparecerán los resultados de cada carga."
+  },
+  "addDomain": {
+    "message": "Añadir dominio"
+  },
+  "configure": {
+    "message": "Configurar análisis"
+  },
+  "saveChanges": {
+    "message": "¿Guardar los cambios en la configuración?"
+  },
+  "discardChanges": {
+    "message": "No guardar"
+  },
+  "confirmClear": {
+    "message": "¿Borrar el historial de todos los dominios, incluidos los registros ocultos por los filtros?"
+  },
+  "confirmRemove": {
+    "message": "¿Eliminar esta carga del historial?"
+  }
+}
