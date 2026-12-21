@@ -1,6 +1,6 @@
 import {$, call, fail, status, showCounts} from './shared.js';
 import {t, translate, dateTime, seconds, number} from './i18n.js';
-import {domain, matches, errorCounts} from './core.js';
+import {domain, matches, origins, errorCounts} from './core.js';
 
 const [tab] = await chrome.tabs.query({currentWindow: true, active: true});
 let host, config, result, starting = false;
@@ -44,8 +44,16 @@ $('run').onclick = async () => {
   $('run').disabled = true;
   $('error').hidden = true;
   try {
-    // Send immediately so the permission request retains the click gesture.
-    await call('startAnalysis', {tabId: tab.id, host});
+    // The popup has a parent browser window. A service worker has none, so
+    // Chrome can show its prompt in a different window. Don't await before
+    // requesting access, and let the worker finish if the popup disappears.
+    const target = {tabId: tab.id, host};
+    const started = call('startAnalysis', target);
+    chrome.permissions.request({origins: origins([host])})
+      .catch(() => false)
+      .then(granted => call('permissionResult', {...target, granted}))
+      .catch(fail);
+    await started;
     window.close();
   } catch (error) {
     starting = false;

@@ -379,15 +379,39 @@ chrome.tabs.onUpdated.addListener((tabId, change, info) => {
   });
 });
 
-async function startAnalysis({tabId, host}) {
+// A permission sheet can close the popup before request() resolves. Listen
+// independently of that page and never hold the network queue while waiting.
+const pendingStarts = new Map();
+chrome.permissions.onAdded.addListener(({origins: added}) => {
+  if (added?.length) for (const pending of pendingStarts.values()) pending.check();
+});
+chrome.tabs.onRemoved.addListener(tabId => pendingStarts.get(tabId)?.finish(false));
+
+function waitForAccess(tabId, host, documentId) {
+  pendingStarts.get(tabId)?.finish(false);
+  return new Promise(resolve => {
+    const timer = setTimeout(() => finish(false), 120000);
+    function finish(granted) {
+      if (pendingStarts.get(tabId)?.finish !== finish) return;
+      clearTimeout(timer);
+      pendingStarts.delete(tabId);
+      resolve(granted);
+    }
+    function check() {
+      chrome.permissions.contains({origins: origins([host])})
+        .then(allowed => { if (allowed) finish(true); }, () => finish(false));
+    }
+    pendingStarts.set(tabId, {host, documentId, finish, check});
+    // Already granted, or onAdded arrived before the message.
+    check();
+  });
+}
+
+async function startAnalysis({tabId, host}, documentId) {
   if (!Number.isInteger(tabId) || tabId < 0 || typeof host !== 'string' ||
       host.includes('*') || domain(host) !== host) throw Error('invalidDomain');
 
-  // This must happen synchronously in onMessage, before any await or queue.
-  // The permission dialog can close the popup. The worker owns the rest.
-  const granted = await chrome.permissions.request({origins: origins([host])})
-    .catch(() => false);
-  if (!granted) throw Error('accessError');
+  if (!await waitForAccess(tabId, host, documentId)) throw Error('accessError');
 
   return enqueue(async () => {
     const tab = await chrome.tabs.get(tabId).catch(() => null);
@@ -425,9 +449,16 @@ chrome.runtime.onMessage.addListener((message, sender, respond) => {
     return true;
   }
   if (!sender.url?.startsWith(chrome.runtime.getURL(''))) return;
-  if (message.type === 'startAnalysis') {
+  if (message.type === 'startAnalysis' || message.type === 'permissionResult') {
     if (sender.url !== chrome.runtime.getURL('popup.html')) return;
-    startAnalysis(message).then(data => respond({data}), error => respond({error: error.message}));
+    if (message.type === 'permissionResult') {
+      const pending = pendingStarts.get(message.tabId);
+      if (pending && pending.documentId === sender.documentId && pending.host === message.host)
+        pending.finish(message.granted === true);
+      respond({data:true});
+      return;
+    }
+    startAnalysis(message, sender.documentId).then(data => respond({data}), error => respond({error: error.message}));
     return true;
   }
   enqueue(async () => {
