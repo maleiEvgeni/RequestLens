@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Live demo — Request Lens</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="demo.css">
+  <script defer src="demo.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="index.html"><img src="icon.png" alt="" width="36" height="36">Request Lens</a>
+      <nav><a href="index.html#start" id="guide">Get started</a><a href="index.html#support" id="support">Support</a><a href="?lang=ru" id="language" lang="ru">Русский</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="eyebrow" id="label">Live demo</p>
+    <h1 id="title">Duplicates &amp; <span>HTTP errors</span></h1>
+    <p class="instructions" id="instructions">Open Request Lens, choose <strong>Add domain and reload</strong> and allow access. Then compare the results below with the latest entry in <strong>Page load history</strong>.</p>
+    <noscript>Enable JavaScript to send the test requests. Для отправки запросов включите JavaScript.</noscript>
+    <div class="controls">
+      <nav id="scenarios" aria-label="Scenario">
+        <a href="?case=all" id="all">Duplicates &amp; errors</a>
+        <a href="?case=duplicates" id="duplicates">Duplicates only</a>
+        <a href="?case=errors" id="errors">Errors only</a>
+        <a href="?case=clean" id="clean">No issues</a>
+      </nav>
+      <button class="button" id="replay" type="button"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11a9 9 0 1 1 2 7M3 4v7h7"/></svg><span id="again">Run again</span></button>
+    </div>
+    <section class="example" aria-labelledby="expected">
+      <h2 id="expected">Expected in Request Lens</h2>
+      <dl class="metrics">
+        <div><dt>Fetch / XHR</dt><dd id="total">—</dd></div>
+        <div><dt id="repeatLabel">Repeats</dt><dd id="repeats">—</dd></div>
+        <div><dt id="errorLabel">HTTP errors</dt><dd id="failures">—</dd></div>
+      </dl>
+      <p class="insight" id="explanation"></p>
+    </section>
+    <section aria-labelledby="log">
+      <div class="bar">
+        <h2 id="log">Request log</h2>
+        <p id="state" role="status"></p>
+      </div>
+      <table aria-labelledby="log">
+        <thead><tr><th id="request">Request</th><th id="source">Function</th><th id="status">Status</th><th id="time">Duration</th></tr></thead>
+        <tbody id="results"></tbody>
+      </table>
+      <p class="note" id="note">Each scenario reloads the page and sends real requests to this site. The log shows the responses received by your browser.</p>
+      <p class="note" id="server">For a real HTTP 503 response, run <code>node request-lens-tests/demo.cjs</code> from the repository root and open the local URL it prints.</p>
+    </section>
+  </main>
+</body>
+</html>

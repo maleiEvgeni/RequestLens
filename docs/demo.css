@@ -1,0 +1,41 @@
+main.wrap { max-width: 930px; padding-block: clamp(32px, 5vw, 60px) 72px }
+h1 { font-size: clamp(2.2rem, 5vw, 3.5rem) }
+h2 { font-size: 1.24rem; letter-spacing: -.025em }
+.eyebrow { margin-bottom: 12px }
+.instructions { margin: 16px 0 28px; max-width: 80ch }
+.controls, #replay { display: flex; align-items: center }
+.controls { flex-wrap: wrap; gap: 12px; justify-content: space-between; margin-bottom: 20px }
+#scenarios { gap: 4px; background: var(--wash); padding: 5px; border-radius: 12px }
+#scenarios a { padding: 7px 14px; border-radius: 8px; text-align: center; text-decoration: none }
+#scenarios a:hover { background: #e9ebfa }
+#scenarios [aria-current] { background: white; box-shadow: 0 1px 5px #17203824 }
+#replay { cursor: pointer; border: 0; font-family: inherit; font-size: .94rem; font-weight: 650; line-height: 1.5 }
+.example { margin-bottom: 16px; background: linear-gradient(115deg, white, #f6f7ff) }
+.metrics { display: grid; grid-template-columns: repeat(3, 1fr); margin: 20px 0; text-align: center }
+.metrics div+div { border-left: 1px solid var(--rule) }
+.metrics dt { color: var(--muted); font-size: .9rem; font-weight: 500 }
+.metrics dd { margin: 4px 0 0; font-size: 2rem; font-weight: 700; line-height: 1.15 }
+#repeats { color: var(--brand) }
+#failures.active, #state.warning { color: #b52e28 }
+#state, .note { font-size: .88rem }
+#state { color: var(--green); font-weight: 600 }
+table { width: 100%; border-collapse: collapse; text-align: left; font-variant-numeric: tabular-nums }
+th, td { padding: 12px; font-size: .94rem; border-bottom: 1px solid var(--rule) }
+th { padding-block: 8px; color: var(--muted); font-size: .83rem; background: var(--wash) }
+th:last-child, td:last-child { text-align: right }
+td small { display: block; color: var(--muted); font-size: .78rem }
+td .method { display: inline-block; font: 650 .85rem/1.5 ui-monospace, monospace }
+td .error { color: #ab2d28; background: #ffecea }
+.note { margin-top: 16px }
+.note+.note { margin-top: 6px }
+@media (max-width: 720px) {
+  #scenarios { display: grid; grid-template-columns: 1fr 1fr; width: 100% }
+  #scenarios a { padding-inline: 4px }
+  #replay { width: 100%; justify-content: center }
+  .metrics dt { font-size: .78rem }
+  .metrics dd { font-size: 1.65rem }
+  .metrics div { display: flex; flex-direction: column; justify-content: space-between; padding-inline: 4px }
+  th, td { padding: 10px 4px; font-size: .8rem }
+  th:nth-child(2), td:nth-child(2) { display: none }
+  td:first-child { width: 50% }
+}
